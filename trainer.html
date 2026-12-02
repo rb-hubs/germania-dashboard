@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Unsere Turniere – F-Junioren 2019 · SV Germania Bietigheim</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1845A6; --blue-l:#e8eefb; --bg:#f2f5fa; --line:#d6e0f2;
+  --ink:#14213d; --muted:#5a6b8c;
+  --green:#1f9d55; --green-l:#e3f6ea; --amber:#d98b00; --amber-l:#fff4dc;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Barlow,system-ui,sans-serif;font-size:16px}
+header{background:var(--blue);color:#fff;padding:22px 18px 26px}
+.wrap{max-width:760px;margin:0 auto}
+.club{font-size:12px;letter-spacing:.22em;font-weight:700;opacity:.85}
+h1{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:40px;line-height:1;margin:6px 0 0}
+.hsub{margin-top:10px;font-size:15px;opacity:.9}
+main{padding:18px 14px 60px}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 12px;font-size:14px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.stat b{font-size:18px;color:var(--ink)}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block}
+section{margin:0 0 26px}
+h2{font-family:"Barlow Condensed",sans-serif;font-size:28px;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 12px}
+.list{display:grid;gap:10px}
+.t{background:#fff;border:1px solid var(--line);border-left:6px solid var(--green);border-radius:var(--r);padding:14px 16px;display:grid;grid-template-columns:78px 1fr;gap:14px;align-items:start}
+.t.wl{border-left-color:var(--amber)}
+.date{text-align:center;background:var(--green-l);border-radius:14px;padding:8px 4px;color:var(--green)}
+.t.wl .date{background:var(--amber-l);color:#9a6200}
+.date .wd{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.date .d{font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:800;line-height:1}
+.date .m{font-size:13px;font-weight:600}
+.t h3{margin:0 0 4px;font-size:19px;line-height:1.2}
+.row{font-size:15px;color:var(--ink);margin:3px 0}
+.row span{color:var(--muted)}
+.hint{display:inline-block;margin-top:6px;background:var(--amber-l);color:#7a4d00;border-radius:10px;padding:4px 9px;font-size:13px;font-weight:600}
+a.map{color:var(--blue);font-weight:600;text-decoration:none;font-size:14px}
+.empty{color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--r);padding:16px;text-align:center}
+footer{color:var(--muted);font-size:13px;text-align:center;margin-top:10px}
+.state{padding:30px;text-align:center;color:var(--muted)}
+@media(max-width:420px){h1{font-size:34px}.t{grid-template-columns:66px 1fr;gap:12px;padding:12px}.date .d{font-size:26px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="club">SV GERMANIA BIETIGHEIM</div>
+  <h1>Unsere Turniere</h1>
+  <div class="hsub">F-Junioren Jahrgang 2019 · Hallensaison 2026/27</div>
+</div></header>
+<main><div class="wrap" id="app"><div class="state">Lade Termine …</div></div></main>
+<script>
+// Einzige Datenquelle: der Turnierplan (turniere.html). Hier wird nichts doppelt gepflegt.
+const WD=["So","Mo","Di","Mi","Do","Fr","Sa"], MON=["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const clean=z=>(!z||/offen/i.test(z))?"Uhrzeit folgt":z.replace(/\s*\(.*?\)\s*/g," ").trim();
+function card(t,wl){
+  const d=new Date(t.datum+"T12:00:00");
+  const ort=t.ort||"";
+  const maps="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(ort);
+  const teams=!wl&&t.teamsBestaetigt>1?`<div class="row"><span>Teams:</span> ${t.teamsBestaetigt}</div>`:"";
+  return `<article class="t${wl?" wl":""}">
+    <div class="date"><div class="wd">${WD[d.getDay()]}</div><div class="d">${d.getDate()}</div><div class="m">${MON[d.getMonth()]}</div></div>
+    <div>
+      <h3>${esc(t.kurz||t.name)}</h3>
+      <div class="row"><span>Zeit:</span> ${esc(clean(t.zeit))}</div>
+      ${ort?`<div class="row"><span>Ort:</span> ${esc(ort)}</div><a class="map" href="${maps}" target="_blank" rel="noopener">📍 Route öffnen</a>`:""}
+      ${teams}
+      ${t.datumUnsicher?`<div class="hint">Datum noch nicht bestätigt</div>`:""}
+    </div></article>`;
+}
+function render(items,stand){
+  const heute=new Date().toISOString().slice(0,10);
+  const kommend=items.filter(t=>t.datum>=heute).sort((a,b)=>a.datum.localeCompare(b.datum));
+  const dabei=kommend.filter(t=>t.status==="zusage");
+  const wl=kommend.filter(t=>t.status==="warteliste");
+  const st=stand?new Date(stand.slice(0,10)+"T12:00:00").toLocaleDateString("de-DE"):"";
+  document.getElementById("app").innerHTML=`
+    <div class="stats">
+      <div class="stat"><span class="dot" style="background:var(--green)"></span><b>${dabei.length}</b> dabei</div>
+      <div class="stat"><span class="dot" style="background:var(--amber)"></span><b>${wl.length}</b> auf der Warteliste</div>
+    </div>
+    <section><h2><span class="dot" style="background:var(--green)"></span>Hier sind wir dabei</h2>
+      <p class="sub">Fest zugesagt.</p>
+      <div class="list">${dabei.map(t=>card(t,false)).join("")||'<div class="empty">Gerade keine festen Termine.</div>'}</div></section>
+    <section><h2><span class="dot" style="background:var(--amber)"></span>Warteliste</h2>
+      <p class="sub">Wir rücken nach, wenn ein Platz frei wird – noch nicht sicher.</p>
+      <div class="list">${wl.map(t=>card(t,true)).join("")||'<div class="empty">Gerade nichts auf der Warteliste.</div>'}</div></section>
+    <footer>Stand ${st}</footer>`;
+}
+fetch("turniere.html",{cache:"no-store"}).then(r=>r.text()).then(h=>{
+  const m=h.match(/<script type="application\/json" id="seed">([\s\S]*?)<\/script>/);
+  const d=JSON.parse(m[1]); render(d.items||[],d.stand);
+}).catch(()=>{document.getElementById("app").innerHTML='<div class="state">Termine konnten nicht geladen werden. Bitte später nochmal öffnen.</div>';});
+</script>
+</body>
+</html>
