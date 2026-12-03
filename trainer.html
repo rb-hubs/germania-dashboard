@@ -59,6 +59,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:10px}
 // Einzige Datenquelle: der Turnierplan (turniere.html). Hier wird nichts doppelt gepflegt.
 const WD=["So","Mo","Di","Mi","Do","Fr","Sa"], MON=["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"];
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const spielform=m=>(!m||/unklar|nicht angegeben/i.test(m))?"noch offen":m;
 const clean=z=>(!z||/offen/i.test(z))?"Uhrzeit folgt":z.replace(/\s*\(.*?\)\s*/g," ").trim();
 function card(t,wl){
   const d=new Date(t.datum+"T12:00:00");
@@ -70,6 +71,7 @@ function card(t,wl){
     <div>
       <h3>${esc(t.kurz||t.name)}</h3>
       <div class="row"><span>Zeit:</span> ${esc(clean(t.zeit))}</div>
+      <div class="row"><span>Spielform:</span> ${esc(spielform(t.modus))}</div>
       ${ort?`<div class="row"><span>Ort:</span> ${esc(ort)}</div><a class="map" href="${maps}" target="_blank" rel="noopener">📍 Route öffnen</a>`:""}
       ${teams}
       ${t.datumUnsicher?`<div class="hint">Datum noch nicht bestätigt</div>`:""}
