@@ -1,0 +1,2506 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Turnierplan 2026/27 – F-Junioren 2019</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1845A6; --blue-d:#11337d; --blue-l:#e8eefb; --bg:#f2f5fa; --line:#d6e0f2;
+  --ink:#14213d; --muted:#5a6b8c; --white:#fff;
+  --green:#1f9d55; --green-l:#e3f6ea; --red:#d33a3a; --red-l:#fdeaea;
+  --amber:#d98b00; --amber-l:#fff4dc; --slate:#6b7a99; --slate-l:#eef1f6;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Barlow,system-ui,sans-serif;font-size:16px}
+button,input,select,textarea{font:inherit;color:inherit}
+header{background:var(--blue);color:#fff;padding:22px 20px 26px}
+.wrap{max-width:1100px;margin:0 auto}
+.club{font-size:12px;letter-spacing:.22em;font-weight:700;opacity:.85}
+.hrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:6px}
+h1{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:44px;line-height:1;margin:0;letter-spacing:.01em}
+.plakette{background:#fff;color:var(--blue);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px}
+.hsub{margin-top:10px;font-size:14px;opacity:.85}
+main{padding:18px 14px 60px}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px 12px;font-size:14px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.stat b{font-size:18px;color:var(--ink)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.calhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.calhead h2{font-family:"Barlow Condensed",sans-serif;font-size:28px;margin:0}
+.navbtn{border:1px solid var(--line);background:#fff;border-radius:12px;width:42px;height:42px;font-size:20px;cursor:pointer;color:var(--blue)}
+.navbtn:hover{background:var(--blue-l)}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.dow{font-size:12px;font-weight:700;color:var(--muted);text-align:center;padding:4px 0}
+.day{min-height:92px;border-radius:12px;background:#f8faff;border:1px solid #edf1fa;padding:4px;display:flex;flex-direction:column;gap:3px;overflow:hidden}
+.day.out{background:transparent;border-color:transparent}
+.day.today{border-color:var(--blue)}
+.dnum{font-size:12px;font-weight:700;color:var(--muted)}
+.ev{border:0;text-align:left;cursor:pointer;border-radius:8px;padding:3px 6px;font-size:12px;font-weight:600;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:100%}
+.ev.t{color:#fff}
+.ev.t.zusage{background:var(--green)} .ev.t.absage{background:var(--red)} .ev.t.warteliste,.ev.t.klaerung{background:var(--amber)}
+.ev.t.angefragt{background:var(--blue)} .ev.t.spieltag{background:#0f766e} .ev.t.entwurf{background:var(--slate)}
+.ev.t.unsicher{outline:2px dashed var(--amber);outline-offset:-2px}
+.ev.a{background:var(--blue-l);color:var(--blue)}
+.ev.r{background:#f1f3f8;color:var(--ink);border:1px solid var(--line)}
+.legend{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:14px;border-radius:4px;display:inline-block}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:22px 0 12px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;font-weight:600;color:var(--muted)}
+.tab.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn{border:0;background:var(--blue);color:#fff;border-radius:12px;padding:10px 16px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.btn:hover{background:var(--blue-d)}
+.btn2{border:1px solid var(--line);background:#fff;color:var(--blue);border-radius:12px;padding:9px 14px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.btn2:hover{background:var(--blue-l)}
+.btn.sm,.btn2.sm{padding:7px 11px;font-size:14px;border-radius:10px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px;transition:box-shadow .3s}
+.tc.flash{box-shadow:0 0 0 4px rgba(24,69,166,.35)}
+.tc .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.tc h3{margin:0;font-size:20px;font-weight:700;line-height:1.15}
+.when{font-family:"Barlow Condensed",sans-serif;font-size:22px;font-weight:700;color:var(--blue)}
+.badge{border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;white-space:nowrap}
+.b-zusage{background:var(--green-l);color:var(--green)} .b-absage{background:var(--red-l);color:var(--red)}
+.b-warteliste,.b-klaerung{background:var(--amber-l);color:#9a6200} .b-angefragt{background:var(--blue-l);color:var(--blue)} .b-spieltag{background:#dff3f0;color:#0f766e}
+.b-entwurf,.b-verzichtet{background:var(--slate-l);color:var(--slate)}
+.ev.t.verzichtet{background:#b8c1d4;text-decoration:line-through}
+.tc.verzichtet{opacity:.7}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:14px}
+.meta dt{color:var(--muted)} .meta dd{margin:0;font-weight:500}
+.warn{background:var(--amber-l);color:#7a4d00;border-radius:12px;padding:8px 10px;font-size:14px;font-weight:600}
+.next{background:var(--blue-l);border-radius:12px;padding:9px 11px;font-size:14px}
+.next b{color:var(--blue)}
+.dates{display:flex;gap:6px;flex-wrap:wrap;font-size:13px}
+.dates span{background:#f4f6fb;border:1px solid var(--line);border-radius:8px;padding:3px 8px;color:var(--muted)}
+.dates b{color:var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+details{border-top:1px solid #edf1fa;padding-top:8px}
+summary{cursor:pointer;font-weight:600;color:var(--blue);font-size:14px}
+pre.msg{white-space:pre-wrap;font-family:inherit;font-size:14px;background:#f8faff;border:1px solid #edf1fa;border-radius:12px;padding:10px;margin:8px 0}
+.hist{list-style:none;margin:8px 0 0;padding:0;font-size:13px}
+.hist li{padding:5px 0;border-bottom:1px dashed #e3e9f5;display:flex;gap:8px}
+.hist time{color:var(--muted);min-width:78px;font-variant-numeric:tabular-nums}
+textarea,input[type=text],input[type=date],input[type=number],input[type=email],select{width:100%;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:#fff}
+textarea{min-height:64px;resize:vertical}
+.note{font-size:14px}
+dialog{border:0;border-radius:20px;padding:0;max-width:560px;width:calc(100% - 24px)}
+dialog::backdrop{background:rgba(20,33,61,.45)}
+.dlg{padding:18px}
+.dlg h3{margin:0 0 12px;font-family:"Barlow Condensed",sans-serif;font-size:26px}
+.f{display:grid;gap:10px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label{font-size:13px;color:var(--muted);font-weight:600;display:grid;gap:4px}
+.chk{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink)}
+.chk input{width:auto}
+.dfoot{display:flex;justify-content:flex-end;gap:8px;margin-top:14px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+.state{padding:30px;text-align:center;color:var(--muted)}
+.contact{font-weight:700;font-size:16px;word-break:break-all}
+.todo{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 16px}
+.col{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px;border-top:6px solid var(--slate)}
+.col.c-send{border-top-color:var(--amber)} .col.c-wait{border-top-color:var(--blue)} .col.c-done{border-top-color:var(--green)}
+.col h2{font-family:"Barlow Condensed",sans-serif;font-size:22px;margin:0 0 2px;display:flex;justify-content:space-between;align-items:center}
+.col h2 .n{background:var(--bg);border-radius:999px;padding:1px 10px;font-size:16px}
+.col .sub{font-size:13px;color:var(--muted);margin-bottom:8px}
+.ti{display:flex;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #edf1fa}
+.ti:first-of-type{border-top:0}
+.ti .go{flex:1;min-width:0;text-align:left;border:0;background:none;cursor:pointer;padding:0}
+.ti .go b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ti .go small{color:var(--muted);font-size:13px}
+.ti .ch{font-size:12px;font-weight:700;border-radius:8px;padding:2px 7px;background:var(--bg);color:var(--muted);white-space:nowrap}
+.empty{font-size:14px;color:var(--muted);padding:6px 0}
+.tc.akut{border:3px solid var(--red);box-shadow:0 0 0 4px var(--red-l)}
+.stats[hidden]{display:none}
+.sync{font-size:13px;font-weight:600;color:var(--muted);margin:0 0 10px;display:flex;align-items:center;gap:8px}
+.sync::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--slate);flex:none}
+.sync.gut::before{background:var(--green)} .sync.warn{color:#8a5a00} .sync.warn::before{background:var(--amber)}
+.ovw{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;margin:0 0 16px}
+.ovw h2{font-family:"Barlow Condensed",sans-serif;font-size:26px;margin:0 0 6px}
+.ovm{font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--muted);text-transform:uppercase;margin:12px 0 4px}
+.ovr{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:4px 12px;align-items:center;width:100%;border:0;background:none;text-align:left;cursor:pointer;padding:8px 0;border-top:1px solid #edf1fa}
+.ovr:hover{background:#f8faff}
+.ovd{white-space:nowrap;font-family:"Barlow Condensed",sans-serif;font-size:20px;font-weight:700;color:var(--blue);line-height:1}
+.ovd small{display:block;white-space:normal;line-height:1.15;font-family:Barlow,sans-serif;font-size:12px;font-weight:600;color:var(--muted)}
+.ovn b{display:block;font-size:16px;line-height:1.2}
+.ovn small{color:var(--muted);font-size:13px}
+.ovs{text-align:right;display:grid;gap:3px;justify-items:end}
+.ovs small{font-size:12px;color:var(--muted);font-weight:600}
+.ovr.past{opacity:.45}
+.mehr>summary{cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:700;color:var(--blue);margin-bottom:14px}
+.ovf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0 8px}
+.ovt{display:flex;flex-direction:column;justify-content:flex-start;gap:2px;line-height:1.2;border:2px solid var(--line);background:#fff;border-radius:14px;padding:10px 12px;text-align:left;cursor:pointer;font:inherit;color:var(--ink);--c:var(--slate)}
+.ovt b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:34px;line-height:1;color:var(--c)}
+.ovt span{font-size:15px;font-weight:700}
+.ovt.dabei{--c:var(--green)} .ovt.moeglich{--c:var(--blue)} .ovt.warten{--c:#b87500} .ovt.nicht{--c:var(--red)}
+.ovt.on{border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c)}
+.ovt:focus-visible,.ovk:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ovks{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.ovk{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer}
+.ovk.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.ovi{font-size:14px;color:var(--muted)}
+.ovr{border-left:5px solid var(--c,transparent);padding-left:10px}
+.ovr.dabei{--c:var(--green)} .ovr.moeglich{--c:var(--blue)} .ovr.warten{--c:var(--amber)}
+div.ovr{cursor:default}
+div.ovr:hover{background:none}
+.ovz{display:block;font-size:14px;margin-top:4px;color:var(--ink)}
+.ovz.warnz{color:#8a5a00;font-weight:600}
+.ova{display:inline-block;background:var(--blue);color:#fff;border-radius:10px;padding:9px 14px;font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
+.ova{border:0;cursor:pointer;font-family:inherit;line-height:1.2;text-align:center}
+.ova.leise{background:var(--blue-l);color:var(--blue)}
+.ova.nein{background:#fff;color:var(--red);box-shadow:inset 0 0 0 1px #e6b8b8}
+.ova:focus-visible,.ovname:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ovname{display:block;border:0;background:none;padding:0;font:inherit;font-weight:700;font-size:16px;line-height:1.2;color:var(--ink);text-align:left;cursor:pointer}
+.ovname:hover{text-decoration:underline}
+.ovb{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.ovdet{background:#f5f8fe;border-radius:14px;padding:14px 16px;margin:4px 0 12px}
+.ovdet .meta{margin:0}
+.ovdet .meta a{color:var(--blue);font-weight:700;overflow-wrap:anywhere}
+.ovdet .ova{margin-top:12px}
+@media(max-width:560px){.ovf{grid-template-columns:repeat(2,minmax(0,1fr))}.ovr.moeglich{align-items:start}.ovs.ovb{display:grid;grid-template-columns:1fr 1fr;grid-column:1/-1;gap:8px;margin:8px 0 4px;justify-items:stretch;justify-content:stretch;grid-auto-flow:row}.ovb a.ova{grid-column:1/-1}.ovb .ova{padding:11px 12px}} .ovr.nicht{--c:var(--red)} .ovr.wfv{--c:#0f766e}
+.ovdone{margin-top:10px;font-size:13px;color:var(--muted)}
+.ovdone b{color:var(--ink)}
+@media(max-width:560px){.ovr{grid-template-columns:84px minmax(0,1fr)}.ovd{font-size:18px}.ovd small{white-space:normal}.ovs{grid-column:2;justify-items:start;text-align:left;grid-auto-flow:column;justify-content:start;gap:8px}}
+.akutbox{border:2px solid var(--red);background:var(--red-l);color:#8f1f1f;border-radius:12px;padding:9px 11px;font-size:14px;font-weight:700}
+.ti.akut{border:2px solid var(--red);background:var(--red-l);border-radius:12px;padding:8px;margin:6px 0}
+.ti.akut .go small{color:#8f1f1f}
+.km{white-space:nowrap}
+.stat.alarm{border:2px solid var(--red);background:var(--red-l);color:#8f1f1f}
+.stat.alarm b{color:var(--red)}
+@media (max-width:860px){.todo{grid-template-columns:1fr}}
+@media (max-width:640px){
+  h1{font-size:36px}
+  .day{min-height:62px;padding:3px}
+  .ev{font-size:10px;padding:2px 4px}
+  .cards{grid-template-columns:1fr}
+  .f2{grid-template-columns:1fr}
+}
+.todo{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:700px){.todo{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="club">SV GERMANIA BIETIGHEIM</div>
+    <div class="hrow"><h1>Turnierplan 2026/27</h1><span class="plakette">F-Junioren 2019</span></div>
+    <div class="hsub">Hallenturniere · Anmeldungen · Antworten</div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="sync aus" id="sync" role="status">Wird abgeglichen …</div>
+  <section class="ovw" id="ovw"></section>
+  <div class="stats" id="stats"></div>
+  <details class="mehr" id="mehr"><summary>Kalender und alle Einzelheiten</summary>
+  <section class="todo" id="todo"></section>
+
+  <section class="card">
+    <div class="calhead">
+      <button class="navbtn" id="prev" aria-label="Vorheriger Monat">‹</button>
+      <h2 id="mtitle"></h2>
+      <button class="navbtn" id="next" aria-label="Nächster Monat">›</button>
+    </div>
+    <div class="grid" id="cal"></div>
+    <div class="legend">
+      <span><i class="sw" style="background:var(--blue)"></i>Turnier angefragt</span>
+      <span><i class="sw" style="background:var(--green)"></i>Zusage</span>
+      <span><i class="sw" style="background:var(--red)"></i>Absage</span>
+      <span><i class="sw" style="background:#0f766e"></i>WFV-Spieltag</span>
+      <span><i class="sw" style="background:var(--amber)"></i>Warteliste / Klärung</span>
+      <span><i class="sw" style="background:var(--slate)"></i>Noch nicht verschickt</span>
+      <span><i class="sw" style="background:var(--blue-l)"></i>↗ Anfrage verschickt</span>
+      <span><i class="sw" style="background:#f1f3f8;border:1px solid var(--line)"></i>↩ Antwort erhalten</span>
+      <span><i class="sw" style="outline:2px dashed var(--amber);outline-offset:-2px;background:var(--slate)"></i>Datum unbestätigt</span>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="tabs" id="tabs"></div>
+    <button class="btn" id="addBtn">+ Turnier</button>
+  </div>
+  <div id="cards"><div class="state">Lade Turniere …</div></div>
+  </details>
+  <p style="font-size:13px;color:var(--muted);margin-top:22px">Stand 28.12.2026</p>
+</main>
+<script type="application/json" id="seed">{
+ "stand": "2026-12-28c",
+ "items": [
+  {
+   "veranstalter": "Emrah Cekic (Freudental) – WhatsApp-Gruppe „LV/Freundschaftsspiele F-Jugend 18/19 schwache“",
+   "kategorie": "F-Junioren",
+   "ort": "Schönenberghalle, Gartenstraße 23, 74392 Freudental",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "status": "verzichtet",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "+49 1522 1475598"
+   },
+   "km": 10,
+   "fahrzeit": 15,
+   "kmHinweis": "geschätzt",
+   "id": "freudental-lv-0812",
+   "name": "Leistungsvergleich Halle Freudental",
+   "kurz": "Freudental LV",
+   "datum": "2026-12-08",
+   "zeit": "16:00–17:45 Uhr",
+   "modus": "Spielform unklar – in der Gruppe nie genannt (nur „LV, 1–2 Mannschaften“)",
+   "startgeld": "keins genannt",
+   "naechsterSchritt": "Keine Aktion – Termin vorbei.",
+   "notizen": "Einen Tag vorher krankheitsbedingt abgesagt.",
+   "antwortDatum": "2026-11-23",
+   "verlauf": [
+    {
+     "d": "2026-11-04",
+     "k": "anfrage",
+     "t": "In der WhatsApp-Abstimmung „Wir kommen“ gewählt"
+    },
+    {
+     "d": "2026-11-18",
+     "k": "notiz",
+     "t": "Neue Hallenzeit 16:00–17:45, Treffpunkt 15:45"
+    },
+    {
+     "d": "2026-11-23",
+     "k": "antwort",
+     "t": "Emrah bestätigt per Direktnachricht: 8.12. eingeplant"
+    },
+    {
+     "d": "2026-12-07",
+     "k": "notiz",
+     "t": "Wir haben abgesagt: 12 Krankmeldungen, nur noch 2 Kinder"
+    }
+   ]
+  },
+  {
+   "id": "hemmingen-2026-12-13",
+   "name": "Nikolausturnier Hemmingen",
+   "kurz": "Hemmingen",
+   "veranstalter": "GSV Hemmingen",
+   "datum": "2026-12-13",
+   "zeit": "offen",
+   "kategorie": "F-Jugend 2019/2018",
+   "ort": "Strohgäuhalle, Eberdingerstraße 36, Hemmingen",
+   "teamsAngefragt": 2,
+   "teamsBestaetigt": 0,
+   "startgeld": "auf Flyer nicht angegeben",
+   "modus": "auf Flyer nicht angegeben",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "0176 30583163"
+   },
+   "status": "verzichtet",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Keine Aktion – Termin vorbei.",
+   "nachricht": "Hallo liebes Hemmingen-Team,\n\nwir würden gerne am 13.12.2026 mit zwei Mannschaften zu Eurem Nikolausturnier am Vormittag kommen.\nF-Jugend (Jahrgang 2019) – SV Germania Bietigheim\n\nName: Andreas Roßbach\nTelefon: 0173 / 230 978 3\n\nHoffe, ihr habt noch zwei Plätze frei! :)\n\nSportliche Grüße\nAndreas",
+   "verlauf": [
+    {
+     "d": "2026-11-02",
+     "k": "notiz",
+     "t": "Folgetermin von „Nikolausturnier Hemmingen“ (06.12.2026) angelegt – Warteliste, Termin noch nicht sicher"
+    },
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "WhatsApp geprüft: nichts Neues. Achtung: Andi schrieb am 01.11. „12.12.“, hier steht 13.12. – Datum klären"
+    },
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Termin vorbei, keine Zusage aus Hemmingen gefunden"
+    }
+   ],
+   "km": 20,
+   "fahrzeit": 20,
+   "akut": "",
+   "baseId": "hemmingen",
+   "datumUnsicher": false,
+   "datumHinweis": "",
+   "abmeldung": "",
+   "notizen": "Folgetermin nur eventuell – Hemmingen plant noch, ob er klappt."
+  },
+  {
+   "id": "weilheim",
+   "name": "REWE Seper Winter Cup Weilheim",
+   "kurz": "Weilheim",
+   "veranstalter": "TSV Weilheim/Teck",
+   "datum": "2026-12-19",
+   "zeit": "F-Jugend 13:00–18:00 Uhr",
+   "ort": "Lindachsporthalle, Egelsbergstraße 1, 73235 Weilheim",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "staerke": "stark",
+   "modus": "3 gegen 3 und 4 gegen 4 parallel",
+   "startgeld": "30 € pro Team",
+   "anmeldeschluss": "2026-11-30",
+   "kontakt": {
+    "typ": "email",
+    "wert": "tsvweilheim-turniere@web.de"
+   },
+   "status": "absage",
+   "anfrageDatum": "2026-10-21",
+   "antwortDatum": "2026-11-01",
+   "naechsterSchritt": "Keine weitere Aktion – nicht erneut anmelden.",
+   "notizen": "Voll, Absage, keine Warteliste (Andi, 02.11.2026).",
+   "nachricht": "Hallo liebes Weilheim Team,\n\nwir würden gerne am 19.12. mit einer Mannschaft zu Euch kommen.\nF-Jugend (2019 - stark) SV Germania Bietigheim\n\nName: Andreas Roßbach\nTelefon: 0173 / 230 978 3\n\nHoffe, ihr habt noch einen Platz frei! :)\n\nSportliche Grüße\nAndreas",
+   "verlauf": [
+    {
+     "d": "2026-10-21",
+     "k": "anfrage",
+     "t": "Anmeldung per E-Mail: 1 Team, Jahrgang 2019, stark"
+    },
+    {
+     "d": "2026-11-01",
+     "k": "antwort",
+     "t": "Absage vom Veranstalter – Turnier bereits voll"
+    }
+   ],
+   "km": 71,
+   "fahrzeit": 55
+  },
+  {
+   "veranstalter": "Emrah Cekic (Freudental) – WhatsApp-Gruppe „LV/Freundschaftsspiele F-Jugend 18/19 schwache“",
+   "kategorie": "F-Junioren",
+   "ort": "Schönenberghalle, Gartenstraße 23, 74392 Freudental",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "status": "verzichtet",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "+49 1522 1475598"
+   },
+   "km": 10,
+   "fahrzeit": 15,
+   "kmHinweis": "geschätzt",
+   "id": "freudental-lv-1222",
+   "name": "Leistungsvergleich Halle Freudental",
+   "kurz": "Freudental LV",
+   "datum": "2026-12-22",
+   "zeit": "16:00–17:45 Uhr",
+   "modus": "Spielform unklar – in der Gruppe nie genannt (nur „LV, 1–2 Mannschaften“)",
+   "startgeld": "keins genannt",
+   "naechsterSchritt": "Keine Aktion – Termin vorbei.",
+   "notizen": "Umfrage vom 17.11. (ursprünglich 16:30–18:00, seit 18.11. gelten 16:00–17:45). Laut Gruppe kommen Hessigheim (Osman, evtl. nur 5 Spieler) und Bönnigheim. Treffpunkt 15:45, Schönenberghalle Freudental, 1–2 Mannschaften.",
+   "antwortDatum": null,
+   "verlauf": [
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "Aus der Gruppe übernommen: Umfrage offen, Andi hat noch nicht abgestimmt"
+    },
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Termin vorbei, keine Zusage von uns gefunden"
+    }
+   ],
+   "anfrageDatum": null,
+   "akut": ""
+  },
+  {
+   "veranstalter": "Emrah Cekic (Freudental) – WhatsApp-Gruppe „LV/Freundschaftsspiele F-Jugend 18/19 schwache“",
+   "kategorie": "F-Junioren",
+   "ort": "Schönenberghalle, Gartenstraße 23, 74392 Freudental",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "status": "absage",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "+49 1522 1475598"
+   },
+   "km": 10,
+   "fahrzeit": 15,
+   "kmHinweis": "geschätzt",
+   "id": "freudental-lv-1229",
+   "name": "Leistungsvergleich Halle Freudental",
+   "kurz": "Freudental LV",
+   "datum": "2026-12-29",
+   "zeit": "16:00–17:45 Uhr",
+   "modus": "Spielform unklar – in der Gruppe nie genannt (nur „LV, 1–2 Mannschaften“)",
+   "startgeld": "keins genannt",
+   "naechsterSchritt": "Keine Aktion – fällt aus.",
+   "notizen": "Fällt aus: Halle geschlossen.",
+   "antwortDatum": "2026-12-16",
+   "verlauf": [
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "Aus der Gruppe übernommen: Umfrage offen, Andi hat noch nicht abgestimmt"
+    },
+    {
+     "d": "2026-12-16",
+     "k": "antwort",
+     "t": "Emrah in der Gruppe: bitte nicht anmelden, Halle geschlossen"
+    }
+   ],
+   "anfrageDatum": null,
+   "akut": ""
+  },
+  {
+   "veranstalter": "Emrah Cekic (Freudental) – WhatsApp-Gruppe „LV/Freundschaftsspiele F-Jugend 18/19 schwache“",
+   "kategorie": "F-Junioren",
+   "ort": "Schönenberghalle, Gartenstraße 23, 74392 Freudental",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "status": "entwurf",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "+49 1522 1475598"
+   },
+   "km": 10,
+   "fahrzeit": 15,
+   "kmHinweis": "geschätzt",
+   "id": "freudental-lv-0105",
+   "name": "Leistungsvergleich Halle Freudental",
+   "kurz": "Freudental LV",
+   "datum": "2027-01-05",
+   "zeit": "16:00–17:45 Uhr",
+   "modus": "Spielform unklar – in der Gruppe nie genannt (nur „LV, 1–2 Mannschaften“)",
+   "startgeld": "keins genannt",
+   "naechsterSchritt": "Entscheiden: Am 05.01. ist Feuerbach fest zugesagt. Nur zusagen, wenn ein zweites Team fährt.",
+   "notizen": "SpVgg Bissingen (2019) hat zugesagt. Treffpunkt 15:45, Schönenberghalle Freudental, 1–2 Mannschaften.",
+   "antwortDatum": null,
+   "verlauf": [
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "Aus der Gruppe übernommen: Umfrage offen, Andi hat noch nicht abgestimmt"
+    },
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Gruppe geprüft: SpVgg Bissingen 2019 kommt; wir spielen am selben Tag in Feuerbach"
+    }
+   ],
+   "anfrageDatum": null,
+   "akut": "",
+   "entdeckt": "2026-11-17",
+   "gruppe": "LV/Freundschaftsspiele F-Jugend"
+  },
+  {
+   "id": "buckenberg",
+   "name": "Heilige Drei Könige Budenzauber",
+   "kurz": "Buckenberg",
+   "veranstalter": "FSV 1921 Pforzheim-Buckenberg",
+   "datum": "2027-01-06",
+   "zeit": "Uhrzeit auf Flyer nicht angegeben",
+   "kategorie": "F-Junioren",
+   "ort": "Konrad-Adenauer-Sporthalle, Kaulbachstraße 30, 75175 Pforzheim",
+   "teamsAngefragt": 2,
+   "teamsBestaetigt": 0,
+   "modus": "auf Flyer nicht angegeben",
+   "startgeld": "35 € („pro Team“ nicht ausdrücklich)",
+   "kontakt": {
+    "typ": "online",
+    "wert": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAMAABzcziBUNlFCWE5RVjQ2R0VPMzdRM1hMWUZVVldDRy4u&origin=QRCode&qrcodeorigin=presentation&route=shorturl"
+   },
+   "status": "absage",
+   "anfrageDatum": "2026-11-02",
+   "antwortDatum": "2026-11-28",
+   "naechsterSchritt": "Keine weitere Aktion – Absage.",
+   "notizen": "Flyer nennt keinen Jahrgang für F-Junioren – im Formular auf 2019 achten. Bambini-Tag ist der 04.01. (nicht unser Jahrgang). Absage per Mail 28.11.2026 (Wilhelm Gering): zu viele Anmeldungen. Der 06.01. ist damit frei.",
+   "nachricht": "Verein: SV Germania Bietigheim\nAltersklasse: F-Junioren, Jahrgang 2019\nAnzahl Mannschaften: 2\nTurnier: 06.01.2027\nAnsprechpartner: Andreas Roßbach\nE-Mail: andreas.rossbach@sv-germania-bietigheim.de\nTelefon: 0173 / 230 978 3",
+   "verlauf": [
+    {
+     "d": "2026-11-01",
+     "k": "notiz",
+     "t": "Flyer erfasst, Anmeldung über QR-Code-Formular (Microsoft Forms) – Versand noch nicht bestätigt"
+    },
+    {
+     "d": "2026-11-02",
+     "k": "anfrage",
+     "t": "Online-Anmeldung abgeschickt (Andi)"
+    },
+    {
+     "d": "2026-11-28",
+     "k": "antwort",
+     "t": "Absage per Mail (Wilhelm Gering, FSV Buckenberg) – zu hohe Nachfrage"
+    }
+   ],
+   "km": 49,
+   "fahrzeit": 40,
+   "akut": ""
+  },
+  {
+   "id": "feuerbach",
+   "name": "Claus Skacel Gedächtnisturnier – F-Juniorenspieltag",
+   "kurz": "Feuerbach",
+   "veranstalter": "Sportvereinigung Feuerbach 1883 e.V. (Turnierreferent Peter Toth)",
+   "datum": "2027-01-05",
+   "zeit": "offen – steht im Spielplan (Mail vom 23.12.)",
+   "kategorie": "F2-Junioren (U8), Jahrgang 2019",
+   "ort": "Hugo-Kunzi-Halle, Wilhelm-Braun-Sportpark, Am Sportpark 1, 70469 Stuttgart-Feuerbach",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 1,
+   "modus": "Mixfeld nach WFV-Bestimmungen – genaue Spielform (3 gegen 3 / 4 gegen 4?) unklar",
+   "startgeld": "40 € – bezahlt",
+   "anmeldeschluss": "2026-12-14",
+   "kontakt": {
+    "typ": "email",
+    "wert": "turnierreferent@sportvg-fussball.de"
+   },
+   "status": "zusage",
+   "anfrageDatum": "2026-12-02",
+   "antwortDatum": "2026-12-11",
+   "naechsterSchritt": "40 € zurückfordern: Der Verein hat zweimal überwiesen. Spielerliste ausfüllen und mitbringen.",
+   "notizen": "Termin ist der 05.01., nicht mehr der 06.01. Platz ist fest. Spielplan und Spielerliste hängen an der Mail vom 23.12.",
+   "betreff": "Anmeldung F-Juniorenspieltag 06.01.2027 – F2 (U8) Jahrgang 2019 – SV Germania Bietigheim",
+   "nachricht": "Hallo Herr Toth, hallo liebes Feuerbach-Team,\n\nin der WhatsApp-Gruppe der U8/U9-Trainer habe ich gelesen, dass Ihr für den F-Juniorenspieltag (Claus Skacel Gedächtnisturnier) am Mittwoch, 06.01.2027, noch eine Mannschaft Jahrgang 2019 sucht. Da sind wir sehr gerne dabei:\n\nSV Germania Bietigheim – F2-Junioren (U8, Jahrgang 2019), 1 Mannschaft, Spielstärke mittel\n\nFalls der 06.01. inzwischen voll ist, würden wir alternativ auch am Dienstag, 05.01.2027, kommen.\n\nDas Startgeld überweisen wir, sobald wir die Bestätigung mit der Bankverbindung haben.\n\nName: Andreas Roßbach\nE-Mail: andreas.rossbach@sv-germania-bietigheim.de\nTelefon: 0173 / 230 978 3\n\nSportliche Grüße\nAndreas",
+   "verlauf": [
+    {
+     "d": "2026-11-11",
+     "k": "notiz",
+     "t": "Einladung erfasst, Mailtext vorbereitet – Versand noch nicht bestätigt"
+    },
+    {
+     "d": "2026-11-11",
+     "k": "notiz",
+     "t": "Auf 1 Team geändert (Andi)"
+    },
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "Postfach geprüft: Anmeldung noch nicht verschickt"
+    },
+    {
+     "d": "2026-11-26",
+     "k": "notiz",
+     "t": "WhatsApp-Gruppe Trainer U8/U9: Feuerbach sucht noch eine Mannschaft für 06.01., Jg. 2019, Spielstärke mittel"
+    },
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "Anmeldung vorbereitet: 06.01. (dort wird ein 2019er-Team gesucht), 05.01. als Alternative"
+    },
+    {
+     "d": "2026-12-02",
+     "k": "anfrage",
+     "t": "Anmeldung für 06.01. von Andi verschickt (05.01. als Alternative)"
+    },
+    {
+     "d": "2026-12-10",
+     "k": "antwort",
+     "t": "Peter Toth: Platz am 05.01. frei geworden"
+    },
+    {
+     "d": "2026-12-11",
+     "k": "notiz",
+     "t": "Andi sagt für den 05.01. zu"
+    },
+    {
+     "d": "2026-12-11",
+     "k": "antwort",
+     "t": "Anmeldebestätigung für den 05.01.2027, 1 Team"
+    },
+    {
+     "d": "2026-12-21",
+     "k": "antwort",
+     "t": "Zahlung eingegangen, Platz fest vergeben"
+    },
+    {
+     "d": "2026-12-23",
+     "k": "antwort",
+     "t": "Spielplan, Turnierbestimmungen und Spielerliste per Mail erhalten"
+    },
+    {
+     "d": "2026-12-21",
+     "k": "notiz",
+     "t": "Dani: zweimal überwiesen, eine Zahlung zurückholen"
+    }
+   ],
+   "km": 22,
+   "fahrzeit": 25,
+   "kmHinweis": "geschätzt",
+   "akut": ""
+  },
+  {
+   "id": "altbach",
+   "name": "Neujahrscup Altbach",
+   "kurz": "Altbach",
+   "veranstalter": "SC Altbach",
+   "datum": "2027-01-10",
+   "zeit": "10:00–13:00 Uhr",
+   "kategorie": "F2",
+   "ort": "Sporthalle, Esslingerstraße 106, 73776 Altbach",
+   "teamsAngefragt": 2,
+   "teamsBestaetigt": 0,
+   "modus": "4 Feldspieler + 1 Torwart",
+   "startgeld": "35 € pro Team",
+   "kontakt": {
+    "typ": "email",
+    "wert": "Fioss@web.de"
+   },
+   "status": "warteliste",
+   "anfrageDatum": "2026-11-01",
+   "antwortDatum": "2026-11-02",
+   "naechsterSchritt": "Auf Nachrücker-Info warten.",
+   "betreff": "Anmeldung Neujahrscup am 10.01.2027 – F2 Jahrgang 2019 – SV Germania Bietigheim",
+   "nachricht": "Hallo liebes Altbach-Team,\n\nwir würden gerne am 10.01.2027 mit zwei Mannschaften zu Eurem Neujahrscup am Vormittag (10:00–13:00 Uhr) kommen.\nF2-Jugend (Jahrgang 2019) – SV Germania Bietigheim\n\nName: Andreas Roßbach\nTelefon: 0173 / 230 978 3\n\nHoffe, ihr habt noch zwei Plätze frei! :)\n\nSportliche Grüße\nAndreas",
+   "verlauf": [
+    {
+     "d": "2026-11-01",
+     "k": "anfrage",
+     "t": "Anmeldung per E-Mail aus dem Germania-Konto verschickt (2 Teams) – von Andi bestätigt"
+    },
+    {
+     "d": "2026-11-02",
+     "k": "antwort",
+     "t": "Voll, aber Warteliste – Rückmeldung per E-Mail"
+    },
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "Postfach geprüft: keine neue Nachricht von der Warteliste"
+    },
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Postfach geprüft: nichts Neues"
+    }
+   ],
+   "km": 41,
+   "fahrzeit": 45,
+   "akut": "",
+   "notizen": "Voll, aber Warteliste (Mail, erfasst 02.11.2026)."
+  },
+  {
+   "veranstalter": "Emrah Cekic (Freudental) – WhatsApp-Gruppe „LV/Freundschaftsspiele F-Jugend 18/19 schwache“",
+   "kategorie": "F-Junioren",
+   "ort": "Schönenberghalle, Gartenstraße 23, 74392 Freudental",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "status": "entwurf",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "+49 1522 1475598"
+   },
+   "km": 10,
+   "fahrzeit": 15,
+   "kmHinweis": "geschätzt",
+   "id": "freudental-lv-0112",
+   "name": "Leistungsvergleich Halle Freudental",
+   "kurz": "Freudental LV",
+   "datum": "2027-01-12",
+   "zeit": "16:00–17:45 Uhr",
+   "modus": "Spielform unklar – in der Gruppe nie genannt (nur „LV, 1–2 Mannschaften“)",
+   "startgeld": "keins genannt",
+   "naechsterSchritt": "In der WhatsApp-Gruppe „LV/Freundschaftsspiele F-Jugend 18/19 schwache“ bei der Umfrage Di 12.01. „Wir kommen“ wählen – das machst du selbst.",
+   "notizen": "Emrah sucht noch Mannschaften (11.12.). Treffpunkt 15:45, Schönenberghalle Freudental, 1–2 Mannschaften.",
+   "antwortDatum": null,
+   "verlauf": [
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "Aus der Gruppe übernommen: Umfrage offen, Andi hat noch nicht abgestimmt"
+    },
+    {
+     "d": "2026-12-11",
+     "k": "notiz",
+     "t": "Emrah sucht für den 12.01. noch Mannschaften"
+    }
+   ],
+   "anfrageDatum": null,
+   "akut": "",
+   "entdeckt": "2026-11-17",
+   "gruppe": "LV/Freundschaftsspiele F-Jugend"
+  },
+  {
+   "id": "schmiden",
+   "name": "Hallenspieltag TSV Schmiden",
+   "kurz": "Schmiden",
+   "veranstalter": "TSV Schmiden",
+   "datum": "2027-01-16",
+   "zeit": "nachmittags (genaue Zeit offen)",
+   "kategorie": "F-Jugend 2019/2018",
+   "ort": "1-2-3 Halle, Schmiden",
+   "teamsAngefragt": 2,
+   "teamsBestaetigt": 0,
+   "modus": "auf Flyer nicht angegeben",
+   "startgeld": "35 € („pro Team“ nicht ausdrücklich)",
+   "kontakt": {
+    "typ": "email",
+    "wert": "Turniere_fussball@tsv-schmiden.de"
+   },
+   "status": "angefragt",
+   "anfrageDatum": "2026-11-02",
+   "antwortDatum": null,
+   "naechsterSchritt": "Entscheiden: Am 16.01. ist schon Zuffenhausen zugesagt. Entweder in Schmiden nachhaken (seit 03.11. keine Antwort) oder Anfrage zurückziehen.",
+   "betreff": "Anmeldung Hallenspieltag am 16.01.2027 – F-Jugend Jahrgang 2019 – SV Germania Bietigheim",
+   "nachricht": "Hallo liebes Schmiden-Team,\n\nwir würden gerne am 16.01.2027 mit zwei Mannschaften zu Eurem Hallenspieltag am Nachmittag kommen.\nF-Jugend (Jahrgang 2019) – SV Germania Bietigheim\n\nName: Andreas Roßbach\nTelefon: 0173 / 230 978 3\n\nHoffe, ihr habt noch zwei Plätze frei! :)\n\nSportliche Grüße\nAndreas",
+   "verlauf": [
+    {
+     "d": "2026-11-01",
+     "k": "notiz",
+     "t": "Flyer erfasst, Mailtext vorbereitet – Versand noch nicht bestätigt"
+    },
+    {
+     "d": "2026-11-03",
+     "k": "anfrage",
+     "t": "Von Andi als verschickt gemeldet – Versanddatum nicht erfasst"
+    },
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "Postfach geprüft: keine Antwort aus Schmiden"
+    },
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Postfach geprüft: nichts Neues"
+    }
+   ],
+   "km": 20,
+   "fahrzeit": 30,
+   "kmHinweis": "bis Ortsmitte Schmiden, Halle nicht exakt gefunden",
+   "akut": "",
+   "notizen": " Seit der Anmeldung keine Antwort per Mail (geprüft 02.12.2026). Gleicher Tag wie Aldente-Cup Zuffenhausen (Zusage)."
+  },
+  {
+   "id": "aldente",
+   "name": "8. Aldente-Cup TV89 Zuffenhausen",
+   "kurz": "Zuffenhausen",
+   "veranstalter": "TV89 Zuffenhausen (Jugendleiter Christian Bauer)",
+   "datum": "2027-01-16",
+   "zeit": "offen (16.01. neu angesetzt)",
+   "kategorie": "F2-Jugend, Jahrgang 2019",
+   "ort": "Talwiesenhalle, Haldenrainstr. 35, 70435 Stuttgart-Zuffenhausen",
+   "teamsAngefragt": 2,
+   "teamsBestaetigt": 1,
+   "modus": "4 gegen 4 auf Minitore (letztes Kind darf Hand) + 3 gegen 3 auf der anderen Hälfte, max. 6 Spieler",
+   "startgeld": "25 € pro Team – Überweisung an TV 1889 Zuffenhausen e.V., IBAN DE34 6009 0300 0401 9970 57, Zweck: Germania Bietigheim + F2 2019 + 16. Januar",
+   "anmeldeschluss": "2026-11-11",
+   "kontakt": {
+    "typ": "online",
+    "wert": "Microsoft-Forms-Umfrage (Link im Flyer)"
+   },
+   "status": "zusage",
+   "anfrageDatum": "2026-11-04",
+   "antwortDatum": "2026-11-13",
+   "naechsterSchritt": "Bei Dani nachfragen, ob die 25 € überwiesen sind – eine Bestätigung liegt nicht vor. Der WhatsApp-Gruppe „F2-Jugend (2019er), 16. Januar“ beitreten, dort kommt der Spielplan.",
+   "notizen": "1 Team pro Verein, max. 6 Spieler. 30 Minuten vor Beginn anmelden, 15 Minuten vorher Besprechung. Parkplätze an der Halle knapp (Hallenbad wird abgerissen) – Kelterplatz oder Wohngebiet. Selber Tag wie Schmiden (angefragt).",
+   "verlauf": [
+    {
+     "d": "2026-11-04",
+     "k": "anfrage",
+     "t": "Online-Anmeldung abgeschickt, 2 Teams (Andi)"
+    },
+    {
+     "d": "2026-11-13",
+     "k": "anfrage",
+     "t": "Formular: 2 Teams für Sa 16.01.2027 F2-Jugend (JG 2019) angemeldet (Andi)"
+    },
+    {
+     "d": "2026-11-08",
+     "k": "antwort",
+     "t": "Absage vom Veranstalter – Turnier vollständig belegt (Mail Christian Bauer)"
+    },
+    {
+     "d": "2026-11-13",
+     "k": "antwort",
+     "t": "Zusage per Mail (Christian Bauer, TV89): 1 Team F2 Jg. 2019 – die frühere Absage ist damit überholt"
+    },
+    {
+     "d": "2026-11-26",
+     "k": "antwort",
+     "t": "Erinnerung: Startgeld fehlt, Nachfrist bis 04.12.2026"
+    },
+    {
+     "d": "2026-12-01",
+     "k": "notiz",
+     "t": "Andi hat Dani die Überweisung weitergeleitet (25 €)"
+    },
+    {
+     "d": "2026-12-26",
+     "k": "antwort",
+     "t": "Infos zu Halle, Parken und Ablauf in der WhatsApp-Community"
+    },
+    {
+     "d": "2026-11-30",
+     "k": "antwort",
+     "t": "Christian Bauer per WhatsApp: „Dann planen wir mit euch“ – Geld war noch nicht eingegangen"
+    }
+   ],
+   "km": 17,
+   "fahrzeit": 20,
+   "kmHinweis": "geschätzt",
+   "akut": ""
+  },
+  {
+   "id": "laemmle",
+   "name": "Getränke Lämmle HallenCup",
+   "kurz": "Lämmle",
+   "veranstalter": "",
+   "datum": "2027-01-24",
+   "zeit": "13:30–17:00 Uhr",
+   "ort": "Rote Halle Obertürkheim, Augsburger Str. 581, 70329 Stuttgart",
+   "teamsAngefragt": 2,
+   "teamsBestaetigt": 0,
+   "modus": "erst 3× 4 gegen 4, danach 3× 3 gegen 3 – nacheinander, max. 8 Spieler/Team",
+   "startgeld": "auf Flyer nicht angegeben",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "+49 1520 5163784"
+   },
+   "status": "angefragt",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Per WhatsApp nachhaken oder abhaken – seit 02.11. keine Antwort.",
+   "notizen": "Online-Link zeigt „Turnier noch nicht gestartet“. Weder freier Platz noch Warteliste bestätigt.",
+   "nachricht": "Hallo liebes Turnier-Team,\n\nwir würden gerne am 24.01.2027 mit zwei Mannschaften vom SV Germania Bietigheim, Jahrgang 2019, zu Eurem Getränke Lämmle HallenCup kommen.\n\nÜber den Online-Link klappt die Anmeldung gerade leider nicht – dort steht, dass das Turnier noch nicht gestartet wurde. Seid ihr schon ausgebucht oder ist die Anmeldung noch nicht freigeschaltet?\n\nFalls ihr schon voll seid, würden wir uns freuen, wenn ihr uns auf die Warteliste setzen könntet! :)\n\nName: Andreas Roßbach\nTelefon: 0173 / 230 978 3\n\nSportliche Grüße\nAndreas",
+   "verlauf": [
+    {
+     "d": "2026-11-01",
+     "k": "notiz",
+     "t": "Nachfrage vorbereitet – Versand noch nicht bestätigt"
+    },
+    {
+     "d": "2026-11-02",
+     "k": "notiz",
+     "t": "WhatsApp-Nummer ergänzt"
+    },
+    {
+     "d": "2026-11-03",
+     "k": "anfrage",
+     "t": "Von Andi als verschickt gemeldet – Versanddatum nicht erfasst"
+    },
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "WhatsApp geprüft: Anfrage am 02.11. an Oliver zugestellt, bis heute keine Antwort"
+    },
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "WhatsApp geprüft: weiterhin keine Antwort"
+    }
+   ],
+   "km": 29,
+   "fahrzeit": 30,
+   "akut": ""
+  },
+  {
+   "id": "holzgerlingen",
+   "name": "BB WOHNBAU Cup 2027",
+   "kurz": "Holzgerlingen",
+   "veranstalter": "SpVgg Holzgerlingen Abt. Fußball (hotze-fussball.de)",
+   "datum": "2027-01-24",
+   "zeit": "vormittags (F2), genaue Zeit offen",
+   "kategorie": "F2-Junioren (U8)",
+   "ort": "Schönbuch-Halle, Weihdorfer Str., 71088 Holzgerlingen",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "Mix-Spielfeld: 4 gegen 4 und 3 gegen 3 parallel, 9 Min Spielzeit",
+   "startgeld": "35 € per Überweisung („pro Team“ nicht ausdrücklich)",
+   "anmeldeschluss": "2026-12-20",
+   "kontakt": {
+    "typ": "email",
+    "wert": "turniere@hotze-fussball.de"
+   },
+   "status": "warteliste",
+   "anfrageDatum": "2026-11-10",
+   "antwortDatum": null,
+   "naechsterSchritt": "Auf Nachrücker-Info warten.",
+   "notizen": "Anmeldebogen muss unterschrieben mit (Datenschutz-Zustimmung). Bankverbindung fürs Startgeld steht nicht im Flyer. Achtung: am selben Tag nachmittags Lämmle HallenCup (13:30, Obertürkheim) – F2 hier ist vormittags, sollte passen. Absage, aber unverbindlich auf Warteliste F2 (Mail Markus Krones/Attila Peter, erfasst 13.11.2026).",
+   "betreff": "Anmeldung BB WOHNBAU Cup am 24.01.2027 – F2-Junioren (U8) Jahrgang 2019 – SV Germania Bietigheim",
+   "nachricht": "Hallo liebes Holzgerlingen-Team,\n\nwir würden gerne am 24.01.2027 mit zwei Mannschaften zu Eurem BB WOHNBAU Cup am Vormittag kommen.\nF2-Junioren (U8, Jahrgang 2019) – SV Germania Bietigheim\n\nDen ausgefüllten und unterschriebenen Anmeldebogen findet Ihr im Anhang. Das Startgeld überweisen wir gerne – schickt uns dafür bitte kurz Eure Bankverbindung.\n\nName: Andreas Roßbach\nE-Mail: andreas.rossbach@sv-germania-bietigheim.de\nTelefon: 0173 / 230 978 3\n\nHoffe, ihr habt noch zwei Plätze frei! :)\n\nSportliche Grüße\nAndreas",
+   "verlauf": [
+    {
+     "d": "2026-11-10",
+     "k": "notiz",
+     "t": "Flyer erfasst, Mail + Anmeldebogen vorbereitet – Versand noch nicht bestätigt"
+    },
+    {
+     "d": "2026-11-13",
+     "k": "antwort",
+     "t": "Absage, F2 überbucht – unverbindlich auf Warteliste (Mail SpVgg Holzgerlingen; Mail-Datum nicht sichtbar)"
+    },
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "Postfach geprüft: keine neue Nachricht von der Warteliste"
+    },
+    {
+     "d": "2026-11-10",
+     "k": "anfrage",
+     "t": "Anmeldung verschickt, danach auf 1 Mannschaft korrigiert"
+    },
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Postfach geprüft: nichts Neues"
+    }
+   ],
+   "km": 45,
+   "fahrzeit": 40,
+   "kmHinweis": "geschätzt",
+   "akut": ""
+  },
+  {
+   "id": "waldebene",
+   "name": "FSV Waldebene Ost – Hallenturnier 2027 (JG 2019)",
+   "kurz": "Waldebene",
+   "veranstalter": "FSV Waldebene Ost",
+   "datum": "2027-01-30",
+   "zeit": "Uhrzeit offen",
+   "kategorie": "F-Junioren",
+   "ort": "Zeppelin-Sporthalle, Stuttgart",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "4+1, max. 7 Spieler im Kader",
+   "startgeld": "35 € pro Mannschaft",
+   "kontakt": {
+    "typ": "email",
+    "wert": "fussball@fsv-waldebene.de"
+   },
+   "status": "entwurf",
+   "naechsterSchritt": "Erst klären: Am 30.01. ist Freudental schon zugesagt. Nur anmelden, wenn ein zweites Team fährt.",
+   "notizen": "Aus WhatsApp-Gruppe Trainer U8/U9 (Flo, FSV Waldebene Ost, 01.12.2026). Ausdrücklich Jahrgang 2019. ACHTUNG: am 30.01. ist schon das Hallenturnier in Freudental zugesagt – nur mit zweitem Team sinnvoll.",
+   "betreff": "Anmeldung Hallenturnier 30.01.2027 – Jahrgang 2019 – SV Germania Bietigheim",
+   "nachricht": "Hallo liebes Waldebene-Team,\n\nwir würden gerne am 30.01.2027 mit einer Mannschaft zu Eurem Hallenturnier kommen.\nJahrgang 2019 – SV Germania Bietigheim\n\nName: Andreas Roßbach\nTelefon: 0173 / 230 978 3\n\nSportliche Grüße\nAndreas",
+   "verlauf": [
+    {
+     "d": "2026-12-01",
+     "k": "notiz",
+     "t": "Ausschreibung in WhatsApp-Gruppe Trainer U8/U9 gefunden – noch nicht angemeldet"
+    }
+   ],
+   "km": 28,
+   "fahrzeit": 30,
+   "kmHinweis": "geschätzt",
+   "entdeckt": "2026-12-01",
+   "gruppe": "Trainer U8 / U9 F Junioren"
+  },
+  {
+   "veranstalter": "Emrah Cekic (Freudental) – WhatsApp-Gruppe „LV/Freundschaftsspiele F-Jugend 18/19 schwache“",
+   "kategorie": "F-Junioren",
+   "ort": "Schönenberghalle, Gartenstraße 23, 74392 Freudental",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 1,
+   "status": "zusage",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "+49 1522 1475598"
+   },
+   "km": 10,
+   "fahrzeit": 15,
+   "kmHinweis": "geschätzt",
+   "id": "freudental-0130",
+   "name": "Hallenturnier Freudental",
+   "kurz": "Freudental",
+   "datum": "2027-01-30",
+   "zeit": "09:00–13:00 Uhr",
+   "modus": "3 gegen 3 auf zwei Feldern, Hin- und Rückrunde, 6 Teams (evtl. 3 gegen 3 + 4+1 im Wechsel, wird vor Ort entschieden)",
+   "startgeld": "keins genannt",
+   "naechsterSchritt": "Teilnehmen. Nur kleine Stehtribüne – möglichst nicht mit ganzer Familie kommen.",
+   "notizen": "Per Abstimmung zugesagt (Andi: „Wir kommen“), Turnier ist voll. Emrah bestätigt am 23.11.: „30.1“. ACHTUNG: Waldebene (Stuttgart) ist am selben Tag.",
+   "antwortDatum": "2026-11-23",
+   "verlauf": [
+    {
+     "d": "2026-11-08",
+     "k": "anfrage",
+     "t": "In der WhatsApp-Abstimmung „Wir kommen“ gewählt"
+    },
+    {
+     "d": "2026-11-13",
+     "k": "notiz",
+     "t": "Emrah: Turnier ist voll"
+    },
+    {
+     "d": "2026-11-23",
+     "k": "antwort",
+     "t": "Emrah bestätigt per Direktnachricht: 30.1. eingeplant"
+    }
+   ]
+  },
+  {
+   "id": "ares",
+   "name": "ARES-CUP F-Junioren (Silber)",
+   "kurz": "Reichenbach",
+   "veranstalter": "VfB Reichenbach/Fils",
+   "datum": "2027-02-06",
+   "zeit": "12:15–15:00 Uhr",
+   "kategorie": "F-Jugend U8, Jahrgang 2018/2019",
+   "ort": "Brühlhalle, Karlstraße, Reichenbach an der Fils",
+   "teamsAngefragt": 2,
+   "teamsBestaetigt": 0,
+   "staerke": "normal",
+   "modus": "WFV-Fairplay-Spieltag Mixed: 4 gegen 4 und 3 gegen 3 nacheinander, ohne Ergebnisse/Tabellen, 5–6 Feldspieler pro Team empfohlen",
+   "startgeld": "30 € pro Team, binnen 2 Wochen nach Zusage",
+   "kontakt": {
+    "typ": "online",
+    "wert": "Online-Turnierseite (Zum Turnier anmelden)"
+   },
+   "status": "absage",
+   "anfrageDatum": null,
+   "antwortDatum": "2026-11-13",
+   "naechsterSchritt": "Keine weitere Aktion – nicht erneut anmelden.",
+   "notizen": "Absage vom Veranstalter per myTMAN-Mail (13.11.2026).",
+   "verlauf": [
+    {
+     "d": "2026-11-04",
+     "k": "notiz",
+     "t": "Turnierseite erfasst – Anmeldung noch nicht bestätigt"
+    },
+    {
+     "d": "2026-11-13",
+     "k": "antwort",
+     "t": "Absage vom Veranstalter (myTMAN-Mail)"
+    }
+   ],
+   "km": 45,
+   "fahrzeit": 40,
+   "kmHinweis": "geschätzt",
+   "akut": ""
+  },
+  {
+   "id": "fellbach",
+   "name": "Valentinstags Cup Fellbach",
+   "kurz": "Fellbach",
+   "veranstalter": "SV Fellbach 1890",
+   "datum": "2027-02-14",
+   "zeit": "09:00–14:00 Uhr",
+   "ort": "Zeppelinsporthalle, 70734 Fellbach",
+   "teamsAngefragt": 2,
+   "teamsBestaetigt": 0,
+   "modus": "4+1",
+   "startgeld": "40 € pro Mannschaft – Überweisung an Sportverein Fellbach 1890 e.V., IBAN DE96 6006 0396 1508 3500 19, Zweck: SV Germania Bietigheim – 14.2.27 – 2019",
+   "kontakt": {
+    "typ": "email",
+    "wert": "turnierkoordinator@svf-fussball.de"
+   },
+   "status": "absage",
+   "anfrageDatum": "2026-11-01",
+   "antwortDatum": "2026-12-15",
+   "naechsterSchritt": "Bei Dani klären, ob die 40 € nach der Absage noch überwiesen wurden – dann zurückfordern.",
+   "notizen": "Platz am 15.12. weitergegeben, weil kein Startgeld eingegangen war.",
+   "betreff": "Anmeldung Valentinstags Cup am 14.02.2027 – Jahrgang 2019 – SV Germania Bietigheim",
+   "nachricht": "Hallo liebes Fellbach-Team,\n\nwir würden gerne am 14.02.2027 mit zwei Mannschaften zu Eurem Valentinstags Cup am Vormittag (09:00–14:00 Uhr) kommen.\nJahrgang 2019 – SV Germania Bietigheim\n\nName: Andreas Roßbach\nTelefon: 0173 / 230 978 3\n\nHoffe, ihr habt noch zwei Plätze frei! :)\n\nSportliche Grüße\nAndreas",
+   "verlauf": [
+    {
+     "d": "2026-11-01",
+     "k": "anfrage",
+     "t": "Anmeldung per E-Mail aus dem Germania-Konto verschickt (2 Teams) – von Andi bestätigt"
+    },
+    {
+     "d": "2026-11-07",
+     "k": "antwort",
+     "t": "Zusage per Mail (Gery Feikes, SV Fellbach) – 1 Team, So 14.02.2027 vormittags"
+    },
+    {
+     "d": "2026-11-15",
+     "k": "antwort",
+     "t": "Teilnahme bestätigt mit Kontodaten: 40 € überweisen, Ansprechpartner + Handynummer nennen (Mail Gery Feikes)"
+    },
+    {
+     "d": "2026-11-27",
+     "k": "antwort",
+     "t": "Erinnerung: Startgebühr noch nicht eingegangen, sonst wird der Platz anderweitig vergeben; Ansprechpartner fehlt noch"
+    },
+    {
+     "d": "2026-12-02",
+     "k": "notiz",
+     "t": "Andi hat geantwortet: Mail war im Spam, wird an den Jugendleiter weitergeleitet"
+    },
+    {
+     "d": "2026-12-11",
+     "k": "antwort",
+     "t": "Gery Feikes plant uns nach Zusage der Zahlung fest ein"
+    },
+    {
+     "d": "2026-12-15",
+     "k": "antwort",
+     "t": "Absage: Startgeld nicht eingegangen, Platz anderweitig vergeben"
+    }
+   ],
+   "km": 32,
+   "fahrzeit": 35
+  },
+  {
+   "id": "reutlingen",
+   "name": "Hallenturnier Reutlinger Juniors",
+   "kurz": "Reutlingen",
+   "veranstalter": "SGM Reutlinger Juniors",
+   "datum": "2027-02-20",
+   "datumUnsicher": true,
+   "datumHinweis": "Flyer nennt „20. Februar“ ohne Jahr – 2027 nur angenommen, beim Veranstalter bestätigen lassen.",
+   "zeit": "ab 13:30 Uhr",
+   "ort": "BZN-Halle, Rommelsbach",
+   "teamsAngefragt": 2,
+   "teamsBestaetigt": 0,
+   "modus": "4 gegen 4 und 3 gegen 3 parallel",
+   "kinderBedarf": "18 Kinder (9 pro Team, eigene Planung)",
+   "startgeld": "30 € laut Flyer („pro Mannschaft“ nicht ausdrücklich)",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "0176 30598716"
+   },
+   "status": "verzichtet",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Keine Aktion – nicht anmelden.",
+   "nachricht": "Hallo liebes Reutlinger-Juniors-Team,\n\nwir würden gerne am 20. Februar mit zwei Mannschaften zu Eurem Hallenturnier um 13:30 Uhr kommen.\nJahrgang 2019 – SV Germania Bietigheim\n\nIst der Termin am 20.02.2027?\n\nName: Andreas Roßbach\nTelefon: 0173 / 230 978 3\n\nHoffe, ihr habt noch zwei Plätze frei! :)\n\nSportliche Grüße\nAndreas",
+   "verlauf": [
+    {
+     "d": "2026-11-01",
+     "k": "notiz",
+     "t": "WhatsApp-Text vorbereitet – Versand noch nicht bestätigt"
+    },
+    {
+     "d": "2026-11-01",
+     "k": "notiz",
+     "t": "Verzichtet – zu weit weg (Andi)"
+    }
+   ],
+   "km": 65,
+   "fahrzeit": 50,
+   "notizen": "Andi: zu weit weg, verzichten."
+  },
+  {
+   "veranstalter": "Emrah Cekic (Freudental) – WhatsApp-Gruppe „LV/Freundschaftsspiele F-Jugend 18/19 schwache“",
+   "kategorie": "F-Junioren",
+   "ort": "Schönenberghalle, Gartenstraße 23, 74392 Freudental",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 1,
+   "status": "zusage",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "+49 1522 1475598"
+   },
+   "km": 10,
+   "fahrzeit": 15,
+   "kmHinweis": "geschätzt",
+   "id": "freudental-0220",
+   "name": "Hallenturnier Freudental",
+   "kurz": "Freudental",
+   "datum": "2027-02-20",
+   "zeit": "09:00–13:00 Uhr",
+   "modus": "3 gegen 3 auf zwei Feldern, Hin- und Rückrunde, 6 Teams (evtl. 3 gegen 3 + 4+1 im Wechsel, wird vor Ort entschieden)",
+   "startgeld": "keins genannt",
+   "naechsterSchritt": "Teilnehmen. Nur kleine Stehtribüne – möglichst nicht mit ganzer Familie kommen.",
+   "notizen": "Per Abstimmung zugesagt (Andi: „Wir kommen“), Turnier ist voll. Emrah bestätigt am 23.11.: „20.2“.",
+   "antwortDatum": "2026-11-23",
+   "verlauf": [
+    {
+     "d": "2026-11-08",
+     "k": "anfrage",
+     "t": "In der WhatsApp-Abstimmung „Wir kommen“ gewählt"
+    },
+    {
+     "d": "2026-11-13",
+     "k": "notiz",
+     "t": "Emrah: Turnier ist voll"
+    },
+    {
+     "d": "2026-11-23",
+     "k": "antwort",
+     "t": "Emrah bestätigt per Direktnachricht: 20.2. eingeplant"
+    }
+   ]
+  },
+  {
+   "id": "neckartal",
+   "name": "Neckartal-Junior-Cup 2027",
+   "kurz": "Hoheneck",
+   "veranstalter": "TVN 1899 (Svenja Greiner)",
+   "datum": "2027-03-13",
+   "zeit": "ab 09:00 Uhr",
+   "kategorie": "F-Jugend, Jahrgang 2019",
+   "ort": "Kugelberghalle, Ludwigsburg-Hoheneck",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "auf Minitore, 2 Felder – genaue Spielform auf Flyer nicht angegeben",
+   "startgeld": "35 € („pro Team“ nicht ausdrücklich)",
+   "kontakt": {
+    "typ": "email",
+    "wert": "svenja.greiner@tvn1899.de"
+   },
+   "status": "absage",
+   "anfrageDatum": null,
+   "antwortDatum": "2026-12-20",
+   "naechsterSchritt": "Keine Aktion – alle Plätze belegt. Auf Wunsch nach einer Warteliste fragen.",
+   "notizen": "",
+   "betreff": "Anmeldung Neckartal-Junior-Cup 13.03.2027 – F-Jugend Jahrgang 2019 – SV Germania Bietigheim",
+   "nachricht": "Hallo Svenja, hallo liebes Neckartal-Team,\n\nwir würden gerne am Samstag, 13.03.2027, mit einer Mannschaft zu Eurem Neckartal-Junior-Cup kommen.\nF-Jugend (Jahrgang 2019) – SV Germania Bietigheim\n\nName: Andreas Roßbach\nE-Mail: andreas.rossbach@sv-germania-bietigheim.de\nTelefon: 0173 / 230 978 3\n\nHoffe, Ihr habt noch einen Platz frei! :)\n\nSportliche Grüße\nAndreas",
+   "verlauf": [
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Flyer erfasst, Mailtext vorbereitet"
+    },
+    {
+     "d": "2026-12-20",
+     "k": "antwort",
+     "t": "Svenja in der Gruppe, 18:32 Uhr: alle Plätze belegt"
+    }
+   ],
+   "km": 12,
+   "fahrzeit": 20,
+   "kmHinweis": "geschätzt",
+   "akut": "",
+   "badge": "Voll",
+   "entdeckt": "2026-12-20",
+   "gruppe": "Trainer U8 / U9 F Junioren"
+  },
+  {
+   "id": "benningen",
+   "name": "F-Jugend-Spieltag Benningen",
+   "kurz": "Benningen",
+   "veranstalter": "TSV Benningen 1899 e.V. (Steffi Eska)",
+   "datum": "2027-06-20",
+   "zeit": "ab 13:00 Uhr",
+   "kategorie": "F-Jugend, Jahrgang 2019",
+   "ort": "Benningen am Neckar",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 1,
+   "staerke": "mittel",
+   "modus": "4 gegen 4 und 3 gegen 3 parallel, mindestens 8 Spieler",
+   "startgeld": "20 € pro Mannschaft – Überweisung an TSV Benningen 1899 e.V., IBAN DE79 6045 0050 1201 0583 48",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "0176 20307712"
+   },
+   "status": "zusage",
+   "anfrageDatum": "2026-12-27",
+   "antwortDatum": "2026-12-27",
+   "naechsterSchritt": "20 € überweisen – erst mit Zahlungseingang ist der Startplatz fest gebucht.",
+   "notizen": "Genauer Platz steht nicht in der Einladung. Einladung aus der WhatsApp-Gruppe „F Ki.Fuß. 2026/2027 Enz/Murr“.",
+   "verlauf": [
+    {
+     "d": "2026-12-27",
+     "k": "anfrage",
+     "t": "Per WhatsApp angemeldet: 1 Mannschaft, Spielstärke mittel"
+    },
+    {
+     "d": "2026-12-27",
+     "k": "antwort",
+     "t": "Daumen hoch von Steffi"
+    }
+   ],
+   "km": 14,
+   "fahrzeit": 20,
+   "kmHinweis": "geschätzt",
+   "akut": ""
+  },
+  {
+   "id": "wfv-1",
+   "name": "1. WFV-Spieltag Frühjahrsrunde",
+   "kurz": "WFV 1",
+   "veranstalter": "WFV, Bezirk Enz/Murr",
+   "datum": "2027-04-17",
+   "zeit": "oder So 18.04.",
+   "kategorie": "F-Jugend",
+   "ort": "",
+   "teamsAngefragt": 0,
+   "teamsBestaetigt": 0,
+   "modus": "",
+   "startgeld": "kostenlos",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": ""
+   },
+   "status": "spieltag",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Auf Ort, Tag und Uhrzeit warten. Mannschaften nachmelden, ummelden oder abmelden geht nur bis 31.12.2026.",
+   "notizen": "Termin aus der WhatsApp-Gruppe „WFV Enz/Murr | Kinderfußball“ (Denise, 11.12.2026).",
+   "verlauf": [
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Termin übernommen"
+    }
+   ],
+   "akut": ""
+  },
+  {
+   "id": "wfv-2",
+   "name": "2. WFV-Spieltag Frühjahrsrunde",
+   "kurz": "WFV 2",
+   "veranstalter": "WFV, Bezirk Enz/Murr",
+   "datum": "2027-04-24",
+   "zeit": "oder So 25.04.",
+   "kategorie": "F-Jugend",
+   "ort": "",
+   "teamsAngefragt": 0,
+   "teamsBestaetigt": 0,
+   "modus": "",
+   "startgeld": "kostenlos",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": ""
+   },
+   "status": "spieltag",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Auf Ort, Tag und Uhrzeit warten.",
+   "notizen": "Termin aus der WhatsApp-Gruppe „WFV Enz/Murr | Kinderfußball“ (Denise, 11.12.2026).",
+   "verlauf": [
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Termin übernommen"
+    }
+   ],
+   "akut": ""
+  },
+  {
+   "id": "wfv-3",
+   "name": "3. WFV-Spieltag Frühjahrsrunde",
+   "kurz": "WFV 3",
+   "veranstalter": "WFV, Bezirk Enz/Murr",
+   "datum": "2027-05-01",
+   "zeit": "oder So 02.05.",
+   "kategorie": "F-Jugend",
+   "ort": "",
+   "teamsAngefragt": 0,
+   "teamsBestaetigt": 0,
+   "modus": "",
+   "startgeld": "kostenlos",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": ""
+   },
+   "status": "spieltag",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Auf Ort, Tag und Uhrzeit warten.",
+   "notizen": "Termin aus der WhatsApp-Gruppe „WFV Enz/Murr | Kinderfußball“ (Denise, 11.12.2026).",
+   "verlauf": [
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Termin übernommen"
+    }
+   ],
+   "akut": ""
+  },
+  {
+   "id": "wfv-4",
+   "name": "4. WFV-Spieltag Frühjahrsrunde",
+   "kurz": "WFV 4",
+   "veranstalter": "WFV, Bezirk Enz/Murr",
+   "datum": "2027-06-05",
+   "zeit": "oder So 06.06.",
+   "kategorie": "F-Jugend",
+   "ort": "",
+   "teamsAngefragt": 0,
+   "teamsBestaetigt": 0,
+   "modus": "",
+   "startgeld": "kostenlos",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": ""
+   },
+   "status": "spieltag",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Auf Ort, Tag und Uhrzeit warten.",
+   "notizen": "Termin aus der WhatsApp-Gruppe „WFV Enz/Murr | Kinderfußball“ (Denise, 11.12.2026).",
+   "verlauf": [
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Termin übernommen"
+    }
+   ],
+   "akut": ""
+  },
+  {
+   "id": "wfv-5",
+   "name": "5. WFV-Spieltag Frühjahrsrunde",
+   "kurz": "WFV 5",
+   "veranstalter": "WFV, Bezirk Enz/Murr",
+   "datum": "2027-06-12",
+   "zeit": "oder So 13.06.",
+   "kategorie": "F-Jugend",
+   "ort": "",
+   "teamsAngefragt": 0,
+   "teamsBestaetigt": 0,
+   "modus": "",
+   "startgeld": "kostenlos",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": ""
+   },
+   "status": "spieltag",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Auf Ort, Tag und Uhrzeit warten.",
+   "notizen": "Termin aus der WhatsApp-Gruppe „WFV Enz/Murr | Kinderfußball“ (Denise, 11.12.2026).",
+   "verlauf": [
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Termin übernommen"
+    }
+   ],
+   "akut": ""
+  },
+  {
+   "id": "germania-0602",
+   "eigen": true,
+   "name": "Hallenspieltag SV Germania Bietigheim",
+   "kurz": "Germania Heim",
+   "veranstalter": "SV Germania Bietigheim (Mathias Schmid)",
+   "datum": "2027-02-06",
+   "zeit": "offen (9, 12 oder 15 Uhr je nach Spielstärke)",
+   "kategorie": "F-Jugend",
+   "ort": "Sporthalle der Ellental-Gymnasien, Ellentalstraße 6, 74321 Bietigheim-Bissingen",
+   "teamsAngefragt": 2,
+   "teamsBestaetigt": 2,
+   "modus": "3 gegen 3 und 4 gegen 4 parallel, 7–12 Kinder pro Team",
+   "startgeld": "",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "",
+    "person": "Gruppe „6.2.27 Samstag Hallenspieltag Germania“"
+   },
+   "status": "zusage",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Festlegen, in welcher Spielstärke die 2 Teams spielen. Spielplan in der WhatsApp-Gruppe prüfen.",
+   "notizen": "Unser eigener Spieltag. 9 Uhr Anfänger, 12 Uhr mittel, 15 Uhr stark.",
+   "verlauf": [
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Andi: Wir spielen mit 2 Mannschaften"
+    }
+   ],
+   "akut": ""
+  },
+  {
+   "id": "feuerbach-0601",
+   "name": "Hallenturnier Feuerbach (2. Tag)",
+   "kurz": "Feuerbach 06.01.",
+   "veranstalter": "",
+   "datum": "2027-01-06",
+   "zeit": "offen",
+   "kategorie": "F-Jugend, Jahrgang 2019",
+   "ort": "Hugo-Kunzi-Halle, Am Sportpark 1, 70469 Stuttgart-Feuerbach",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "",
+   "startgeld": "40 €",
+   "kontakt": {
+    "typ": "email",
+    "wert": "turnierreferent@sportvg-fussball.de"
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Entscheiden und anmelden. Ob noch ein Platz frei ist, steht nicht in der Gruppe.",
+   "notizen": "Phil (Feuerbach) sucht genau eine Mannschaft Jahrgang 2019, mittel. Zuerst am 26.11. gepostet, am 18.12. erneut. Am 05.01. spielen wir dort schon.",
+   "entdeckt": "2026-11-26",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-12-18",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": "",
+   "km": 22,
+   "fahrzeit": 25,
+   "kmHinweis": "geschätzt",
+   "staerke": "mittel",
+   "zuletzt": "2026-12-18"
+  },
+  {
+   "id": "heubach-0901",
+   "name": "Hallenturnier TSV Heubach",
+   "kurz": "Heubach",
+   "veranstalter": "",
+   "datum": "2027-01-09",
+   "zeit": "09:00–12:30 Uhr",
+   "kategorie": "F-Jugend 2018/2019 und Mädchen",
+   "ort": "Sporthalle, Adlerstraße 80, 73540 Heubach",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "4 gegen 4 und 3 gegen 3, mindestens 4 Spieler",
+   "startgeld": "40 €",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "0176 23687016"
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Entscheiden und anmelden. Ob noch ein Platz frei ist, steht nicht in der Gruppe.",
+   "notizen": "",
+   "entdeckt": "2026-12-06",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-12-06",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": "",
+   "km": 80,
+   "fahrzeit": 70,
+   "kmHinweis": "geschätzt"
+  },
+  {
+   "id": "pforzheim-3001",
+   "name": "Ujkani Winter Cup, SV Kickers Pforzheim",
+   "kurz": "Pforzheim",
+   "veranstalter": "",
+   "datum": "2027-01-30",
+   "zeit": "ab 09:00 Uhr",
+   "kategorie": "F-Junioren 2018/2019",
+   "ort": "Ludwig-Erhard-Halle, Pforzheim",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "",
+   "startgeld": "30 €",
+   "kontakt": {
+    "typ": "online",
+    "wert": "https://app.culbify.de/verein/svkickerspforzheim/winter-cup-2027-anmeldung"
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Entscheiden und anmelden. Ob noch ein Platz frei ist, steht nicht in der Gruppe.",
+   "notizen": "",
+   "entdeckt": "2026-12-03",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-12-03",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": "",
+   "km": 45,
+   "fahrzeit": 45,
+   "kmHinweis": "geschätzt",
+   "anmeldeschluss": "2027-01-16"
+  },
+  {
+   "id": "beilstein-3101",
+   "name": "Hallenturnier TGV Eintracht Beilstein",
+   "kurz": "Beilstein",
+   "veranstalter": "",
+   "datum": "2027-01-31",
+   "zeit": "12:00–14:30 Uhr",
+   "kategorie": "F2, Jahrgang 2019",
+   "ort": "Sporthalle Beilstein",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "maximal 6 Kinder pro Mannschaft",
+   "startgeld": "30 €",
+   "kontakt": {
+    "typ": "email",
+    "wert": "Jugendturnier@tgv-beilstein-aktive.de"
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Entscheiden und anmelden. Ob noch ein Platz frei ist, steht nicht in der Gruppe.",
+   "notizen": "",
+   "entdeckt": "2026-12-05",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-12-05",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": "",
+   "km": 25,
+   "fahrzeit": 30,
+   "kmHinweis": "geschätzt"
+  },
+  {
+   "id": "zuffenhausen-0602",
+   "name": "Hallenspieltag SSV Zuffenhausen",
+   "kurz": "SSV Zuffenhausen",
+   "veranstalter": "",
+   "datum": "2027-02-06",
+   "zeit": "offen",
+   "kategorie": "F2, Jahrgang 2019",
+   "ort": "Talwiesenhalle, Stuttgart-Zuffenhausen",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "Mix-System, nicht parallel",
+   "startgeld": "20 €",
+   "kontakt": {
+    "typ": "email",
+    "wert": "Turnier@ssv-zuffenhausen.de"
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Entscheiden und anmelden. Ob noch ein Platz frei ist, steht nicht in der Gruppe.",
+   "notizen": "",
+   "entdeckt": "2026-11-15",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-11-15",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": "",
+   "km": 17,
+   "fahrzeit": 20,
+   "kmHinweis": "geschätzt"
+  },
+  {
+   "id": "ebingen-0702",
+   "name": "Faschingsturnier FV Rot-Weiß Ebingen",
+   "kurz": "Ebingen",
+   "veranstalter": "",
+   "datum": "2027-02-07",
+   "zeit": "nachmittags",
+   "kategorie": "F-Jugend 2018/2019",
+   "ort": "Mazmannhalle, Albstadt-Ebingen",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "4 gegen 4 ohne Torwart, 3 Felder",
+   "startgeld": "25 €",
+   "kontakt": {
+    "typ": "email",
+    "wert": "kontakt@rwebingen.de"
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Entscheiden und anmelden. Ob noch ein Platz frei ist, steht nicht in der Gruppe.",
+   "notizen": "",
+   "entdeckt": "2026-12-07",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-12-07",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": "",
+   "km": 110,
+   "fahrzeit": 90,
+   "kmHinweis": "geschätzt",
+   "anmeldeschluss": "2027-01-15"
+  },
+  {
+   "id": "heubach-2102",
+   "name": "Hallenturnier TSV Heubach",
+   "kurz": "Heubach",
+   "veranstalter": "",
+   "datum": "2027-02-21",
+   "zeit": "09:00–12:30 Uhr",
+   "kategorie": "F-Jugend 2018/2019 und Mädchen",
+   "ort": "Sporthalle, Adlerstraße 80, 73540 Heubach",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "4 gegen 4 und 3 gegen 3, mindestens 4 Spieler",
+   "startgeld": "40 €",
+   "kontakt": {
+    "typ": "whatsapp",
+    "wert": "0176 23687016"
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Entscheiden und anmelden. Ob noch ein Platz frei ist, steht nicht in der Gruppe.",
+   "notizen": "",
+   "entdeckt": "2026-12-06",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-12-06",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": "",
+   "km": 80,
+   "fahrzeit": 70,
+   "kmHinweis": "geschätzt"
+  },
+  {
+   "id": "hedelfingen-2702",
+   "name": "Hallenspieltag SSV Zuffenhausen in Hedelfingen",
+   "kurz": "Hedelfingen",
+   "veranstalter": "",
+   "datum": "2027-02-27",
+   "zeit": "offen",
+   "kategorie": "F2, Jahrgang 2019",
+   "ort": "Stuttgart-Hedelfingen",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "Mix-System, nicht parallel",
+   "startgeld": "20 €",
+   "kontakt": {
+    "typ": "email",
+    "wert": "Turnier@ssv-zuffenhausen.de"
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Entscheiden und anmelden. Ob noch ein Platz frei ist, steht nicht in der Gruppe.",
+   "notizen": "",
+   "entdeckt": "2026-11-22",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-11-22",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": "",
+   "km": 30,
+   "fahrzeit": 35,
+   "kmHinweis": "geschätzt"
+  },
+  {
+   "id": "satteldorf-2702",
+   "name": "Hallenturnier SpVgg Gröningen-Satteldorf",
+   "kurz": "Satteldorf",
+   "veranstalter": "",
+   "datum": "2027-02-27",
+   "zeit": "ab 14:00 Uhr",
+   "kategorie": "F2-Junioren",
+   "ort": "Sporthalle, Barenhalder Straße 5, 74589 Satteldorf",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "3 gegen 3 und 4 gegen 4, maximal 10 Spieler",
+   "startgeld": "20 €",
+   "kontakt": {
+    "typ": "online",
+    "wert": "https://verein-manager.de/anmeldung/halle"
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Entscheiden und anmelden. Ob noch ein Platz frei ist, steht nicht in der Gruppe.",
+   "notizen": "",
+   "entdeckt": "2026-11-18",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-11-18",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": "",
+   "km": 100,
+   "fahrzeit": 75,
+   "kmHinweis": "geschätzt",
+   "anmeldeschluss": "2027-01-08"
+  },
+  {
+   "id": "plieningen-0605",
+   "name": "Next Generation Cup, KV Plieningen",
+   "kurz": "Plieningen",
+   "veranstalter": "",
+   "datum": "2027-05-06",
+   "zeit": "nachmittags",
+   "kategorie": "F-Junioren 2018 und jünger",
+   "ort": "Stuttgart-Plieningen",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "3 gegen 3 und 4 gegen 4, maximal 10 Spieler",
+   "startgeld": "30 €",
+   "kontakt": {
+    "typ": "email",
+    "wert": "milena.schmid@kv-plieningen.de"
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Entscheiden und anmelden. Ob noch ein Platz frei ist, steht nicht in der Gruppe.",
+   "notizen": "Donnerstag, Christi Himmelfahrt.",
+   "entdeckt": "2026-12-12",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-12-12",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": "",
+   "km": 40,
+   "fahrzeit": 40,
+   "kmHinweis": "geschätzt"
+  },
+  {
+   "id": "gaertringen-1007",
+   "name": "EDEKA Weinle Cup, FC Gärtringen",
+   "kurz": "Gärtringen",
+   "veranstalter": "",
+   "datum": "2027-07-10",
+   "zeit": "vormittags",
+   "kategorie": "F2, Jahrgang 2019",
+   "ort": "Gärtringen",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "",
+   "startgeld": "35 €",
+   "kontakt": {
+    "typ": "unbekannt",
+    "wert": ""
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "Anmeldelink steht im PDF in der WhatsApp-Gruppe (Timo, 09.12.).",
+   "notizen": "",
+   "entdeckt": "2026-12-09",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-12-09",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": "",
+   "km": 55,
+   "fahrzeit": 50,
+   "kmHinweis": "geschätzt",
+   "anmeldeschluss": "2027-06-01"
+  },
+  {
+   "id": "eberwincup",
+   "name": "Eberwincup 2027",
+   "kurz": "Eberwincup",
+   "veranstalter": "",
+   "datum": null,
+   "zeit": "",
+   "kategorie": "F-Jugend",
+   "ort": "",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "",
+   "startgeld": "",
+   "kontakt": {
+    "typ": "unbekannt",
+    "wert": ""
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "PDF in der WhatsApp-Gruppe öffnen (Paddy, 28.12.): Datum und Jahrgang stehen nur dort.",
+   "notizen": "",
+   "entdeckt": "2026-12-28",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": ""
+  },
+  {
+   "id": "kaffeemitte",
+   "name": "Kaffee Mitte Cup 2027",
+   "kurz": "Kaffee Mitte",
+   "veranstalter": "",
+   "datum": null,
+   "zeit": "",
+   "kategorie": "F-Jugend",
+   "ort": "",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "",
+   "startgeld": "",
+   "kontakt": {
+    "typ": "unbekannt",
+    "wert": ""
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "PDF in der WhatsApp-Gruppe öffnen (Sebastian Schäffler, 24.11.): Datum und Jahrgang stehen nur dort.",
+   "notizen": "",
+   "entdeckt": "2026-11-24",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-11-24",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": ""
+  },
+  {
+   "id": "waiblingen",
+   "name": "Happy Sun Hallenturnier, VfL Waiblingen",
+   "kurz": "Waiblingen",
+   "veranstalter": "",
+   "datum": null,
+   "zeit": "",
+   "kategorie": "F-Jugend",
+   "ort": "",
+   "teamsAngefragt": 1,
+   "teamsBestaetigt": 0,
+   "modus": "",
+   "startgeld": "",
+   "kontakt": {
+    "typ": "email",
+    "wert": "turniere.fussball@gmail.com"
+   },
+   "status": "entwurf",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "naechsterSchritt": "PDF in der WhatsApp-Gruppe öffnen (Claudio, 15.11.): Datum und Jahrgang stehen nur dort.",
+   "notizen": "",
+   "entdeckt": "2026-11-15",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "verlauf": [
+    {
+     "d": "2026-11-15",
+     "k": "notiz",
+     "t": "Ausschreibung in der WhatsApp-Gruppe „Trainer U8 / U9 F Junioren“"
+    }
+   ],
+   "akut": ""
+  },
+  {
+   "id": "spielberg-2606",
+   "name": "42. Jugendturnier SV Spielberg",
+   "kurz": "Spielberg",
+   "veranstalter": "SV Spielberg 1920 e.V.",
+   "datum": "2027-06-26",
+   "zeit": "ab 11:45 Uhr",
+   "kategorie": "F-Junioren 2018/2019",
+   "ort": "IN-Software Sportpark, Am Talberg 16, 76307 Karlsbad",
+   "teamsAngefragt": 2,
+   "teamsBestaetigt": 0,
+   "modus": "4+1 gegen 4+1",
+   "startgeld": "kostenlos",
+   "kontakt": {
+    "typ": "online",
+    "wert": "https://www.turnierpro.de/turnier/42-jugendturnier"
+   },
+   "status": "klaerung",
+   "badge": "Schon gemeldet?",
+   "anfrageDatum": null,
+   "antwortDatum": null,
+   "entdeckt": "2026-12-12",
+   "gruppe": "Trainer U8 / U9 F Junioren",
+   "naechsterSchritt": "Klären, ob die zwei gemeldeten Germania-Teams 2019er oder 2018er sind.",
+   "notizen": "Auf der Turnierseite stehen „SV Germania Bietigheim 1“ und „2“. Das Feld ist voll (24 von 24).",
+   "verlauf": [
+    {
+     "d": "2026-12-28",
+     "k": "notiz",
+     "t": "Turnierseite geprüft: zwei Germania-Teams gemeldet, Feld voll"
+    }
+   ],
+   "km": 65,
+   "fahrzeit": 55,
+   "kmHinweis": "geschätzt",
+   "akut": ""
+  }
+ ],
+ "geprueft": "2026-12-28"
+}</script>
+
+<dialog id="dlg"><form class="dlg" id="dlgForm" method="dialog"></form></dialog>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+const STATUS = {
+  entwurf:{l:"Noch nicht verschickt"}, angefragt:{l:"Angefragt"}, klaerung:{l:"Klärung offen"},
+  warteliste:{l:"Warteliste"}, zusage:{l:"Zusage"}, absage:{l:"Absage"}, verzichtet:{l:"Verzichtet"}, spieltag:{l:"WFV-Spieltag"}
+};
+const MONTHS=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+const WD=["So","Mo","Di","Mi","Do","Fr","Sa"];
+let db=null, col=null, items=[], loaded=false, filter="alle";
+const now=new Date(); let view={y:now.getFullYear(), m:now.getMonth()};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const todayISO=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const fmt=iso=>{if(!iso)return"";const [y,m,d]=iso.split("-");return d+"."+m+"."+y};
+const fmtLong=iso=>{if(!iso)return"";const d=new Date(iso+"T12:00:00");return WD[d.getDay()]+", "+fmt(iso)};
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(toast._t);toast._t=setTimeout(()=>e.classList.remove("on"),2200)}
+async function copy(text,label){
+  try{await navigator.clipboard.writeText(text);toast((label||"Text")+" kopiert")}
+  catch(e){const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy");toast((label||"Text")+" kopiert")}catch(_){toast("Kopieren nicht möglich – bitte manuell markieren")}ta.remove()}
+}
+function waLink(num,text){
+  let n=String(num||"").replace(/[^\d+]/g,"");if(!n)return null;
+  if(n.startsWith("+"))n=n.slice(1);else if(n.startsWith("00"))n=n.slice(2);else if(n.startsWith("0"))n="49"+n.slice(1);
+  return "https://wa.me/"+n+"?text="+encodeURIComponent(text||"");
+}
+
+/* ---------- Stats ---------- */
+function renderStats(){
+  const ak=items.filter(isAkut).length;
+  $("#stats").innerHTML=ak?`<div class="stat alarm"><b>${ak}</b>⚠️ Handlungsbedarf</div>`:"";
+  $("#stats").hidden=!ak;
+}
+
+/* ---------- Calendar ---------- */
+function eventsByDay(){
+  const m={};const add=(iso,e)=>{if(!iso)return;(m[iso]=m[iso]||[]).push(e)};
+  items.forEach(t=>{
+    add(t.datum,{k:"t",t});
+    (t.verlauf||[]).forEach(v=>{ if(v.k==="anfrage") add(v.d,{k:"a",t}); if(v.k==="antwort") add(v.d,{k:"r",t}); });
+  });
+  Object.values(m).forEach(arr=>{const seen=new Set();for(let i=arr.length-1;i>=0;i--){const key=arr[i].k+arr[i].t.id;if(seen.has(key))arr.splice(i,1);else seen.add(key)}});
+  return m;
+}
+function renderCal(){
+  $("#mtitle").textContent=MONTHS[view.m]+" "+view.y;
+  const first=new Date(view.y,view.m,1);const start=(first.getDay()+6)%7;
+  const days=new Date(view.y,view.m+1,0).getDate();const ev=eventsByDay();const tIso=todayISO();
+  let h=["Mo","Di","Mi","Do","Fr","Sa","So"].map(d=>`<div class="dow">${d}</div>`).join("");
+  for(let i=0;i<start;i++)h+=`<div class="day out"></div>`;
+  for(let d=1;d<=days;d++){
+    const iso=view.y+"-"+String(view.m+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+    const list=(ev[iso]||[]).sort((a,b)=>(a.k==="t"?0:1)-(b.k==="t"?0:1));
+    h+=`<div class="day${iso===tIso?" today":""}"><div class="dnum">${d}</div>`+list.map(e=>{
+      const n=esc(e.t.kurz||e.t.name);
+      if(e.k==="t")return `<button class="ev t ${e.t.status}${e.t.datumUnsicher?" unsicher":""}" data-go="${e.t.id}" title="Turnier: ${esc(e.t.name)} – ${STATUS[e.t.status].l}${e.t.datumUnsicher?" (Datum unbestätigt)":""}">${e.t.datumUnsicher?"? ":""}${n}</button>`;
+      if(e.k==="a")return `<button class="ev a" data-go="${e.t.id}" title="Anfrage verschickt: ${esc(e.t.name)}">↗ ${n}</button>`;
+      return `<button class="ev r" data-go="${e.t.id}" title="Antwort erhalten: ${esc(e.t.name)}">↩ ${n}</button>`;
+    }).join("")+`</div>`;
+  }
+  $("#cal").innerHTML=h;
+}
+
+/* ---------- Cards ---------- */
+function isAkut(t){return !!t.akut&&(t.status==="entwurf"||t.status==="klaerung"||(t.status==="verzichtet"&&!!t.abmeldung))}
+const mapsUrl=t=>"https://www.google.com/maps/dir/?api=1&origin="+encodeURIComponent("Bietigheim-Bissingen")+"&destination="+encodeURIComponent(t.ort);
+const kmTxt=t=>t.km?`ca. ${t.km} km`:"";
+const GROUPS={
+  verschicken:t=>(t.status==="entwurf"&&!willNicht(t))||t.status==="klaerung",
+  warten:t=>t.status==="angefragt"||t.status==="warteliste",
+  erledigt:t=>willNicht(t)||t.status==="zusage"||t.status==="absage"||t.status==="verzichtet"
+};
+function renderTodo(){
+  const byDate=(a,b)=>(a.datum||"9999").localeCompare(b.datum||"9999");
+  const ch=t=>{const k=(t.kontakt||{}).typ;return k==="email"?"✉️ Mail":k==="whatsapp"?"💬 WhatsApp":k==="online"?"🌐 Formular":"❓ Kontakt fehlt"};
+  const row=(t,extra,btn)=>`<div class="ti${isAkut(t)?" akut":""}"><button class="go" data-go="${t.id}"><b>${isAkut(t)?"⚠️ ":""}${esc(t.kurz||t.name)}${t.datumUnsicher?" ?":""}</b><small>${t.datum?fmt(t.datum):"Datum offen"} · <span class="km">${kmTxt(t)}</span> · ${extra}${isAkut(t)?"<br>"+esc(t.akut):""}</small></button>${btn||""}</div>`;
+  const send=items.filter(GROUPS.verschicken).sort(byDate);
+  const wait=items.filter(GROUPS.warten).sort(byDate);
+  $("#todo").innerHTML=`
+  <div class="col c-send"><h2>Noch verschicken <span class="n">${send.length}</span></h2><div class="sub">Text liegt bereit – du entscheidest, wie</div>
+    ${send.map(t=>row(t,(t.teamsAngefragt||"?")+(+t.teamsAngefragt===1?" Team":" Teams")+(t.status==="klaerung"?" · Klärung":""),`<span class="ch">${ch(t)}</span>${t.nachricht?`<button class="btn sm" data-copy="text" data-id="${t.id}" title="Nachricht kopieren">📋</button>`:""}`)).join("")||`<div class="empty">Alles raus 👍</div>`}</div>
+  <div class="col c-wait"><h2>Warte auf Antwort <span class="n">${wait.length}</span></h2><div class="sub">Verschickt, Antwort offen</div>
+    ${wait.map(t=>row(t,(t.status==="warteliste"?`<span class="badge b-warteliste">Warteliste</span>`:`<span class="badge b-angefragt">Angefragt</span> `+fmt(t.anfrageDatum)),`<span class="ch">${ch(t)}</span>`)).join("")||`<div class="empty">Nichts offen</div>`}</div>`;
+}
+function overlaps(t){return t.datum?items.filter(o=>o.id!==t.id&&o.datum===t.datum&&o.status!=="absage"):[]}
+const FILTERS={alle:()=>true,verschicken:GROUPS.verschicken,warten:GROUPS.warten,zusage:t=>t.status==="zusage",spieltag:t=>t.status==="spieltag",absage:t=>t.status==="absage"||t.status==="verzichtet"||willNicht(t)};
+function filtered(){
+  return items.filter(FILTERS[filter]).sort((a,b)=>(a.datum||"9999").localeCompare(b.datum||"9999"));
+}
+function renderTabs(){
+  const n=k=>items.filter(FILTERS[k]).length;
+  $("#tabs").innerHTML=[["alle","Alle"],["verschicken","Noch verschicken"],["warten","Warte auf Antwort"],["zusage","Zusagen"],["spieltag","WFV-Spieltage"],["absage","Absage / verzichtet"]].map(([k,l])=>`<button class="tab${filter===k?" on":""}" data-tab="${k}">${l} (${n(k)})</button>`).join("");
+}
+function card(t){
+  const st=STATUS[t.status]||STATUS.entwurf;
+  const ov=overlaps(t);
+  const k=t.kontakt||{};
+  let contact="";
+  if(k.typ==="email"&&k.wert){
+    const mail="mailto:"+encodeURIComponent(k.wert)+"?subject="+encodeURIComponent(t.betreff||"")+"&body="+encodeURIComponent(t.nachricht||"");
+    contact=`<div><div class="contact">✉️ ${esc(k.wert)}</div><div class="row" style="margin-top:6px">
+      <button class="btn2 sm" data-copy="mail" data-id="${t.id}">Adresse kopieren</button>
+      ${t.betreff?`<button class="btn2 sm" data-copy="betreff" data-id="${t.id}">Betreff kopieren</button>`:""}
+      <a class="btn2 sm" href="${mail}">In Mail-App öffnen</a></div></div>`;
+  }else if(k.typ==="whatsapp"&&k.wert){
+    const wl=waLink(k.wert,t.nachricht);
+    contact=`<div><div class="contact">💬 ${esc(k.wert)}</div><div class="row" style="margin-top:6px">
+      <button class="btn2 sm" data-copy="nummer" data-id="${t.id}">Nummer kopieren</button>
+      ${wl?`<a class="btn2 sm" href="${wl}" target="_blank" rel="noopener">In WhatsApp öffnen</a>`:""}</div></div>`;
+  }else if(k.typ==="online"&&k.wert){
+    contact=`<div><div class="contact">🌐 Online-Formular</div><div class="row" style="margin-top:6px">
+      <a class="btn2 sm" href="${esc(k.wert)}" target="_blank" rel="noopener">Formular öffnen</a>
+      <button class="btn2 sm" data-copy="mail" data-id="${t.id}">Link kopieren</button></div></div>`;
+  }else if(t.status!=="spieltag"&&!t.eigen){
+    contact=`<div class="warn">Kontakt fehlt${k.hinweis?": "+esc(k.hinweis):""} – über „Bearbeiten“ ergänzen.</div>`;
+  }
+  const teams=t.status==="spieltag"?"noch offen":(t.teamsAngefragt||0)+" angefragt"+(t.teamsBestaetigt?" · "+t.teamsBestaetigt+" bestätigt":"")+(t.staerke?" ("+esc(t.staerke)+")":"");
+  const hist=(t.verlauf||[]).slice().sort((a,b)=>(b.d||"").localeCompare(a.d||"")).map(v=>`<li><time>${fmt(v.d)}</time><span>${esc(v.t)}</span></li>`).join("");
+  const isOpen=["entwurf","angefragt","klaerung","warteliste"].includes(t.status);
+  return `<article class="tc${isAkut(t)?" akut":""}${t.status==="verzichtet"?" verzichtet":""}" id="t-${t.id}">
+    <div class="top"><div>
+      <div class="when">${t.datum?fmtLong(t.datum):"Datum offen"}${t.datumUnsicher?" ?":""}${t.zeit?" · "+esc(t.zeit):""}</div>
+      <h3>${esc(t.name)}</h3></div>
+      <span class="badge b-${t.status}">${st.l}</span></div>
+    ${isAkut(t)?`<div class="akutbox">⚠️ Handlungsbedarf: ${esc(t.akut)}</div>`:""}
+    ${t.datumUnsicher?`<div class="warn">⚠️ ${esc(t.datumHinweis||"Datum noch nicht bestätigt")}</div>`:""}
+    ${ov.length?`<div class="warn">⚠️ Terminüberschneidung mit: ${ov.map(o=>esc(o.name)).join(", ")}</div>`:""}
+    <dl class="meta">
+      ${t.veranstalter?`<dt>Veranstalter</dt><dd>${esc(t.veranstalter)}</dd>`:""}
+      ${t.ort?`<dt>Ort</dt><dd>${esc(t.ort)}</dd>`:""}
+      ${t.km?`<dt>Anfahrt</dt><dd>ca. ${t.km} km · ~${t.fahrzeit} min ab Bietigheim-Bissingen${t.kmHinweis?" ("+esc(t.kmHinweis)+")":""}</dd>`:""}
+      ${t.ort?`<dt>Route</dt><dd><a href="${mapsUrl(t)}" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">📍 In Google Maps öffnen</a></dd>`:""}
+      <dt>Jahrgang</dt><dd>2019${t.kategorie?" · "+esc(t.kategorie):""}</dd>
+      <dt>Teams</dt><dd>${teams}</dd>
+      ${t.modus?`<dt>Modus</dt><dd>${esc(t.modus)}</dd>`:""}
+      ${t.kinderBedarf?`<dt>Kinder</dt><dd>${esc(t.kinderBedarf)}</dd>`:""}
+      ${t.startgeld?`<dt>Startgeld</dt><dd>${esc(t.startgeld)}</dd>`:""}
+      ${t.anmeldeschluss?`<dt>Meldeschluss</dt><dd>${fmt(t.anmeldeschluss)}</dd>`:""}
+      <dt>Kanal</dt><dd>${k.typ==="email"?"E-Mail (Germania-Konto)":k.typ==="whatsapp"?"WhatsApp":k.typ==="online"?"Online-Formular":"–"}${k.person?" · "+esc(k.person):""}</dd>
+    </dl>
+    <div class="dates">
+      <span>Turnier <b>${t.datum?fmt(t.datum)+(t.datumUnsicher?" ?":""):"–"}</b></span>
+      <span>Angefragt <b>${t.anfrageDatum?fmt(t.anfrageDatum):"–"}</b></span>
+      <span>Antwort <b>${t.antwortDatum?fmt(t.antwortDatum):"–"}</b></span>
+    </div>
+    ${contact}
+    ${t.naechsterSchritt?`<div class="next"><b>Nächster Schritt:</b> ${esc(t.naechsterSchritt)}</div>`:""}
+    <div class="row">
+      ${t.nachricht?`<button class="btn sm" data-copy="text" data-id="${t.id}">📋 ${k.typ==="online"?"Formulardaten":"Nachricht"} kopieren</button>`:""}
+      ${t.status==="entwurf"||t.status==="klaerung"?`<button class="btn2 sm" data-act="sent" data-id="${t.id}">✓ Verschickt</button>`:""}
+      ${isOpen||t.status==="warteliste"?`<button class="btn2 sm" data-act="answer" data-id="${t.id}">Antwort erfassen</button>`:""}
+      <button class="btn2 sm" data-act="follow" data-id="${t.id}">+ Folgetermin</button>
+      ${t.status!=="absage"&&t.status!=="verzichtet"&&t.status!=="spieltag"?`<button class="btn2 sm" style="color:var(--red)" data-act="cancel" data-id="${t.id}">✕ Absagen</button>`:""}
+      ${t.abmeldung?`<button class="btn sm" data-copy="abmeldung" data-id="${t.id}">📋 Abmeldung kopieren</button>`:""}
+      ${t.abmeldung&&t.akut?`<button class="btn2 sm" data-act="abgemeldet" data-id="${t.id}">✓ Abmeldung verschickt</button>`:""}
+      <button class="btn2 sm" data-act="note" data-id="${t.id}">Notiz</button>
+      <button class="btn2 sm" data-act="edit" data-id="${t.id}">Bearbeiten</button>
+    </div>
+    ${t.notizen?`<div class="note"><b>Notiz:</b> ${esc(t.notizen)}</div>`:""}
+    ${t.nachricht?`<details><summary>Nachrichtentext ansehen</summary>${t.betreff?`<div style="font-size:13px;margin-top:6px"><b>Betreff:</b> ${esc(t.betreff)}</div>`:""}<pre class="msg">${esc(t.nachricht)}</pre></details>`:""}
+    <details${hist?"":" hidden"}><summary>Verlauf (${(t.verlauf||[]).length})</summary><ul class="hist">${hist}</ul></details>
+  </article>`;
+}
+function renderCards(){
+  if(!loaded)return;
+  const list=filtered();
+  $("#cards").innerHTML=list.length?`<div class="cards">${list.map(card).join("")}</div>`:`<div class="state">${items.length?"Keine Turniere in diesem Filter.":"Noch keine Turniere erfasst."}</div>`;
+}
+/* ---------- Überblick ---------- */
+let ovFilter="dabei", ovOffen=null;
+let nein=new Set();
+const willNicht=t=>t.status==="entwurf"&&nein.has(t.id);
+function setNein(id,ja){
+  ovOffen=null;
+  const ok=aendere({id,nein:ja});
+  toast(ok?(ja?"Verschoben nach „Nicht dabei“":"Wieder unter „Könnten wir noch“"):"Konnte nicht gespeichert werden");
+}
+function ovDetails(t){
+  const k=t.kontakt||{};
+  const wert=k.wert?(k.typ==="online"?`<a href="${esc(k.wert)}" target="_blank" rel="noopener">Anmeldeformular</a>`:k.typ==="email"?`<a href="mailto:${encodeURIComponent(k.wert)}">${esc(k.wert)}</a>`:k.typ==="whatsapp"?`<a href="${waLink(k.wert,"")}" target="_blank" rel="noopener">${esc(k.wert)}</a>`:esc(k.wert)):"";
+  const z=(l,v)=>v?`<dt>${l}</dt><dd>${v}</dd>`:"";
+  return `<div class="ovdet"><dl class="meta">
+    ${z("Datum",t.datum?fmtLong(t.datum)+(t.zeit?" · "+esc(t.zeit):""):"steht nur im PDF")}
+    ${z("Ort",t.ort?esc(t.ort)+` · <a href="${mapsUrl(t)}" target="_blank" rel="noopener">Route</a>`:"")}
+    ${z("Anfahrt",t.km?`ca. ${t.km} km · ~${t.fahrzeit} min`:"")}
+    ${z("Für wen",esc(t.kategorie||""))}
+    ${z("Spielstärke",esc(t.staerke||""))}
+    ${z("Spielform",esc(t.modus||""))}
+    ${z("Startgeld",esc(t.startgeld||""))}
+    ${z("Anmelden bis",t.anmeldeschluss?fmt(t.anmeldeschluss):"")}
+    ${z("Veranstalter",esc(t.veranstalter||""))}
+    ${z("Kontakt",wert)}
+    ${z("In WhatsApp",t.entdeckt?fmtLong(t.entdeckt)+(t.zuletzt?", zuletzt "+fmtLong(t.zuletzt):"")+(t.gruppe?`<br>Gruppe „${esc(t.gruppe)}“`:""):"")}
+    ${z("Nächster Schritt",willNicht(t)?"":esc(t.naechsterSchritt||""))}
+    ${z("Notiz",esc(t.notizen||""))}
+  </dl>${willNicht(t)?`<button class="ova leise" data-nein="${t.id}" data-ja="0">Doch wieder zeigen</button>`:""}</div>`;
+}
+const vorbei=t=>!!t.datum&&t.datum<todayISO();
+function ovGruppe(t){
+  if(t.status==="spieltag")return "wfv";
+  if(t.status==="zusage")return "dabei";
+  if(t.status==="absage"||t.status==="verzichtet"||vorbei(t)||willNicht(t))return "nicht";
+  return t.status==="entwurf"?"moeglich":"warten";
+}
+const OV={dabei:"Dabei",moeglich:"Könnten wir noch",warten:"Warten auf Antwort",nicht:"Nicht dabei",wfv:"WFV-Spieltage",alle:"Alle"};
+const teamTxt=n=>n?n+(+n===1?" Team":" Teams"):"";
+const tagKurz=iso=>WD[new Date(iso+"T12:00:00").getDay()]+" "+iso.slice(8,10)+"."+iso.slice(5,7)+".";
+function anmeldeText(t){
+  return t.nachricht||`Hallo zusammen,\n\nwir würden gerne am ${fmt(t.datum)} mit einer Mannschaft zu Eurem Turnier kommen.\nF-Jugend (Jahrgang 2019) – SV Germania Bietigheim\n\nIst noch ein Platz frei?\n\nName: Andreas Roßbach\nE-Mail: andreas.rossbach@sv-germania-bietigheim.de\nTelefon: 0173 / 230 978 3\n\nSportliche Grüße\nAndreas`;
+}
+function anmeldeKnopf(t){
+  const k=t.kontakt||{};
+  if(!t.datum)return "";
+  if(k.typ==="email"&&k.wert)return `<a class="ova" href="mailto:${encodeURIComponent(k.wert)}?subject=${encodeURIComponent(t.betreff||`Anmeldung ${t.name}, ${fmt(t.datum)} – F-Jugend Jahrgang 2019 – SV Germania Bietigheim`)}&body=${encodeURIComponent(anmeldeText(t))}">Mail vorbereiten</a>`;
+  if(k.typ==="whatsapp"&&k.wert)return `<a class="ova" href="${waLink(k.wert,anmeldeText(t))}" target="_blank" rel="noopener">WhatsApp vorbereiten</a>`;
+  if(k.typ==="online"&&k.wert)return `<a class="ova" href="${esc(k.wert)}" target="_blank" rel="noopener">Formular öffnen</a>`;
+  return "";
+}
+function renderOverview(){
+  const sorted=items.slice().sort((a,b)=>(a.datum||"9999").localeCompare(b.datum||"9999"));
+  const G={dabei:[],moeglich:[],warten:[],nicht:[],wfv:[],alle:sorted};
+  sorted.forEach(t=>{const g=ovGruppe(t);if(g==="nicht"||!vorbei(t))G[g].push(t)});
+  G.nicht.sort((a,b)=>vorbei(a)-vorbei(b));
+  const nTeams=G.dabei.reduce((n,t)=>n+(+t.teamsBestaetigt||0),0);
+  const info={dabei:`Fest zugesagt mit zusammen ${teamTxt(nTeams)||"0 Teams"}`,moeglich:`Noch nicht angemeldet. WhatsApp zuletzt geprüft am ${fmt(SEED.geprueft)}. Freie Plätze bitte beim Veranstalter erfragen.`,
+    warten:"Angefragt oder auf der Warteliste",nicht:"Absage, ausgebucht, verzichtet oder „Will ich nicht“",wfv:"Frühjahrsrunde, kostenlos. Ort und Uhrzeit folgen",alle:"Alle Termine nach Datum"}[ovFilter];
+  let lastM="",html="";
+  G[ovFilter].forEach(t=>{
+    const g=ovGruppe(t);
+    const m=ovFilter==="nicht"&&vorbei(t)?"Schon vorbei":t.datum?MONTHS[+t.datum.slice(5,7)-1]+" "+t.datum.slice(0,4):"Datum steht nur im PDF";
+    if(m!==lastM){html+=`<div class="ovm">${m}</div>`;lastM=m}
+    const zeit=/nicht angegeben|^offen/i.test(t.zeit||"")?"Zeit offen":(t.zeit||"").replace(/ ?\(.*\)/,"").replace(/^F-Jugend /,"").replace(/, genaue Zeit offen/,"");
+    const datum=`<span class="ovd">${t.datum?tagKurz(t.datum):"?"}${t.datumUnsicher?" ?":""}<small>${esc(zeit)}</small></span>`;
+    const ort=(t.ort||"").split(",");
+    if(g==="moeglich"&&ovFilter==="moeglich"){
+      const gleich=t.datum?items.filter(o=>o.id!==t.id&&o.datum===t.datum&&o.status==="zusage"):[];
+      const stadt=(ort[ort.length-1]||"").replace(/\d{5}/,"").trim();
+      const geld=(t.startgeld||"").split(/ [–(p]/)[0];
+      html+=`<div class="ovr moeglich">${datum}
+        <span class="ovn"><button class="ovname" data-det="${t.id}" aria-expanded="${ovOffen===t.id}">${esc(t.name)}</button><small>${[stadt,t.km?"ca. "+t.km+" km":"",/\d/.test(geld)?geld.replace(" ","\u00a0"):""].filter(Boolean).map(esc).join(" · ")}</small>
+        ${t.entdeckt?`<span class="ovz">In WhatsApp seit ${tagKurz(t.entdeckt)}${t.zuletzt?", zuletzt "+tagKurz(t.zuletzt):""}</span>`:""}
+        ${t.anmeldeschluss?`<span class="ovz"><b style="display:inline;font-size:14px">Anmelden bis ${fmt(t.anmeldeschluss)}</b></span>`:""}
+        ${gleich.length?`<span class="ovz warnz">Am selben Tag schon zugesagt: ${gleich.map(o=>esc(o.kurz||o.name)).join(", ")}</span>`:""}
+        ${!t.datum||(t.kontakt||{}).typ==="unbekannt"?`<span class="ovz">${esc(t.naechsterSchritt)}</span>`:""}</span>
+        <span class="ovs ovb">${anmeldeKnopf(t)}<button class="ova leise" data-det="${t.id}" aria-expanded="${ovOffen===t.id}">${ovOffen===t.id?"Details zu":"Details"}</button><button class="ova nein" data-nein="${t.id}" data-ja="1">Will ich nicht</button></span></div>${ovOffen===t.id?ovDetails(t):""}`;
+      return;
+    }
+    const badge=willNicht(t)?"Will ich nicht":t.badge||(g==="dabei"?"✓ Dabei":t.status==="entwurf"?(g==="nicht"?"Nicht angemeldet":"Noch nicht angemeldet"):STATUS[t.status].l);
+    const teams=g==="dabei"?teamTxt(t.teamsBestaetigt):g==="warten"?teamTxt(t.teamsAngefragt):"";
+    html+=`<button class="ovr ${g}${vorbei(t)?" past":""}" data-det="${t.id}" aria-expanded="${ovOffen===t.id}">${datum}
+      <span class="ovn"><b>${esc(t.name)}</b><small>${esc(ort[0])}${t.km?" · ca. "+t.km+" km":""}</small></span>
+      <span class="ovs"><span class="badge b-${t.status}">${esc(badge)}</span>${teams?`<small>${teams}</small>`:""}</span></button>${ovOffen===t.id?ovDetails(t):""}`;
+  });
+  const tile=k=>`<button class="ovt ${k}${ovFilter===k?" on":""}" data-ov="${k}" aria-pressed="${ovFilter===k}"><b>${G[k].length}</b><span>${OV[k]}</span></button>`;
+  const chip=k=>`<button class="ovk${ovFilter===k?" on":""}" data-ov="${k}" aria-pressed="${ovFilter===k}">${OV[k]} (${G[k].length})</button>`;
+  $("#ovw").innerHTML=`<h2>Wo sind wir dabei?</h2><div class="ovf">${["dabei","moeglich","warten","nicht"].map(tile).join("")}</div><div class="ovks">${chip("wfv")}${chip("alle")}</div>
+    <div class="ovi">${info}</div>`+(html||`<div class="empty">Keine Termine</div>`);
+}
+function renderAll(){renderOverview();renderStats();renderTodo();renderCal();renderTabs();renderCards()}
+const byId=id=>items.find(t=>t.id===id);
+
+/* ---------- Writes ---------- */
+async function save(id,patch,msg){
+  if(!col){toast("Speichern nicht möglich – keine Verbindung zur Datenbank");return false}
+  try{await col.doc(id).update(patch);toast(msg||"Gespeichert");return true}
+  catch(e){toast(e&&e.code==="invalid_argument"?"Keine Schreibrechte oder ungültige Daten":"Speichern fehlgeschlagen – bitte nochmal");console.error(e);return false}
+}
+const addHist=(t,entry)=>[...(t.verlauf||[]),entry];
+
+/* ---------- Dialogs ---------- */
+const dlg=$("#dlg"), form=$("#dlgForm");
+function openDlg(html,onOk){
+  form.innerHTML=html+`<div class="dfoot"><button type="button" class="btn2" data-x>Abbrechen</button><button type="submit" class="btn">Speichern</button></div>`;
+  form.querySelector("[data-x]").onclick=()=>dlg.close();
+  form.onsubmit=async ev=>{ev.preventDefault();const ok=await onOk(new FormData(form));if(ok!==false)dlg.close()};
+  dlg.showModal();
+}
+function dlgSent(t){
+  openDlg(`<h3>Verschickt: ${esc(t.name)}</h3><div class="f">
+    <label>Versanddatum<input type="date" name="d" value="${todayISO()}" required></label>
+    <label>Kanal<select name="kanal"><option value="E-Mail"${t.kontakt&&t.kontakt.typ==="email"?" selected":""}>E-Mail</option><option value="WhatsApp"${t.kontakt&&t.kontakt.typ==="whatsapp"?" selected":""}>WhatsApp</option><option value="Online-Formular">Online-Formular</option><option value="Telefon">Telefon</option></select></label>
+    <label>Notiz (optional)<input type="text" name="n"></label></div>`,
+  fd=>{const d=fd.get("d"),n=fd.get("n");
+    return save(t.id,{status:"angefragt",anfrageDatum:d,naechsterSchritt:"Auf Antwort warten.",
+      verlauf:addHist(t,{d,k:"anfrage",t:"Anfrage per "+fd.get("kanal")+" verschickt ("+(t.teamsAngefragt||"?")+" Teams)"+(n?" – "+n:"")})},"Als verschickt markiert")});
+}
+function dlgAnswer(t){
+  openDlg(`<h3>Antwort: ${esc(t.name)}</h3><div class="f">
+    <label>Ergebnis<select name="s"><option value="zusage">Zusage</option><option value="absage">Absage</option><option value="warteliste">Warteliste</option></select></label>
+    <div class="f2"><label>Antwortdatum<input type="date" name="d" value="${todayISO()}" required></label>
+    <label>Bestätigte Teams<input type="number" name="b" min="0" max="5" value="${t.teamsAngefragt||2}"></label></div>
+    <label>Von wem / Rückmeldung<input type="text" name="n" placeholder="z. B. Name, Startzeit, Gruppen …"></label></div>`,
+  fd=>{const s=fd.get("s"),d=fd.get("d"),n=fd.get("n"),b=+fd.get("b")||0;
+    const next={zusage:"Startgeld/Ablauf klären, Kader planen.",absage:"Keine weitere Aktion.",warteliste:"Auf Nachrücker-Info warten."}[s];
+    const patch={status:s,antwortDatum:d,naechsterSchritt:next,
+      verlauf:addHist(t,{d,k:"antwort",t:STATUS[s].l+(s==="zusage"?" ("+b+" Teams)":"")+(n?" – "+n:"")})};
+    if(s==="zusage")patch.teamsBestaetigt=b; else patch.teamsBestaetigt=0;
+    return save(t.id,patch,STATUS[s].l+" gespeichert")});
+}
+function dlgNote(t){
+  openDlg(`<h3>Notiz: ${esc(t.name)}</h3><div class="f">
+    <label>Notiz (bleibt auf der Karte stehen)<textarea name="n">${esc(t.notizen||"")}</textarea></label>
+    <label class="chk"><input type="checkbox" name="h" checked> Zusätzlich in den Verlauf schreiben</label></div>`,
+  fd=>{const n=String(fd.get("n")||"").trim();const patch={notizen:n};
+    if(fd.get("h")&&n&&n!==(t.notizen||""))patch.verlauf=addHist(t,{d:todayISO(),k:"notiz",t:"Notiz: "+n});
+    return save(t.id,patch,"Notiz gespeichert")});
+}
+function abmeldeText(t,grund){
+  const ort=(t.kurz||t.veranstalter||"Turnier");
+  return `Hallo liebes ${ort}-Team,\n\nleider müssen wir unsere Anmeldung für ${t.name} am ${t.datum?fmt(t.datum):"geplanten Termin"} (${t.teamsAngefragt||2} Mannschaften, Jahrgang 2019, SV Germania Bietigheim) wieder absagen${grund?" – "+grund:""}.\n\nSorry für die Umstände und danke Euch!\n\nSportliche Grüße\nAndreas Roßbach\n0173 / 230 978 3`;
+}
+function dlgCancel(t){
+  const gemeldet=["angefragt","warteliste","zusage"].includes(t.status);
+  openDlg(`<h3>Absagen: ${esc(t.name)}</h3><div class="f">
+    <div class="note">${gemeldet?"Ihr seid dort schon angefragt/gemeldet – ich erstelle dir einen Abmeldetext zum Kopieren.":"Noch nicht angemeldet – wird nur als „Verzichtet“ abgelegt, nichts zu verschicken."}</div>
+    <label>Datum<input type="date" name="d" value="${todayISO()}" required></label>
+    <label>Grund<select name="g"><option value="">(ohne Grund)</option><option>zu weit weg</option><option>Termin passt nicht</option><option>zu wenige Kinder verfügbar</option><option>anderes Turnier am selben Tag</option></select></label>
+    <label>Oder eigener Grund<input type="text" name="g2"></label></div>`,
+  fd=>{const d=fd.get("d"),g=String(fd.get("g2")||"").trim()||fd.get("g");
+    const patch={status:"verzichtet",teamsBestaetigt:0,akut:"",
+      naechsterSchritt:gemeldet?"Abmeldung an Veranstalter schicken (Text kopieren).":"Keine Aktion.",
+      verlauf:addHist(t,{d,k:"notiz",t:(gemeldet?"Wir sagen ab":"Verzichtet")+(g?" – "+g:"")})};
+    if(gemeldet){patch.abmeldung=abmeldeText(t,g);patch.akut="Abmeldung an Veranstalter noch schicken."}
+    return save(t.id,patch,gemeldet?"Abgesagt – Abmeldetext bereit":"Als verzichtet markiert")});
+}
+function dlgFollow(t){
+  openDlg(`<h3>Folgetermine: ${esc(t.name)}</h3><div class="f">
+    <div class="note">Nur Datum eintragen – Veranstalter, Ort, Kontakt, Startgeld und Nachricht werden übernommen. Leere Felder werden ignoriert.</div>
+    <div class="f2">${[1,2,3,4,5].map(i=>`<label>Termin ${i}<input type="date" name="d${i}"></label>`).join("")}<label>Uhrzeit (optional)<input type="text" name="zeit" placeholder="offen"></label></div>
+    <label>Status der neuen Termine<select name="s"><option value="entwurf">Noch anfragen</option><option value="warteliste">Auf Warteliste</option><option value="angefragt">Schon angefragt</option></select></label></div>`,
+  async fd=>{
+    const ds=[1,2,3,4,5].map(i=>fd.get("d"+i)).filter(Boolean);
+    if(!ds.length){toast("Mindestens ein Datum eintragen");return false}
+    const s=fd.get("s"),zeit=String(fd.get("zeit")||"").trim()||"offen",heute=todayISO();
+    const base=(t.baseId||t.id);
+    for(const d of ds){
+      const id=base+"-"+d;
+      if(byId(id)){toast("Termin "+fmt(d)+" gibt es schon");continue}
+      const msg=(t.nachricht||"").split(fmt(t.datum||"")).join(fmt(d));
+      const n={...t,id,baseId:base,datum:d,zeit,datumUnsicher:false,datumHinweis:"",status:s,teamsBestaetigt:0,
+        anfrageDatum:s==="entwurf"?null:heute,antwortDatum:s==="warteliste"?heute:null,abmeldung:"",notizen:"",
+        akut:s==="entwurf"?"Folgetermin – noch nicht angefragt.":"",
+        naechsterSchritt:s==="entwurf"?"Anfragen (Text kopieren).":s==="warteliste"?"Auf Nachrücker-Info warten.":"Auf Antwort warten.",
+        nachricht:msg,betreff:(t.betreff||"").split(fmt(t.datum||"")).join(fmt(d)),
+        verlauf:[{d:heute,k:s==="angefragt"?"anfrage":s==="warteliste"?"antwort":"erfasst",t:"Folgetermin von „"+t.name+"“ ("+(t.datum?fmt(t.datum):"–")+") angelegt"+(s==="warteliste"?" – Warteliste":"")}]};
+      await col.doc(id).set(n);
+    }
+    toast(ds.length+" Folgetermin(e) angelegt");return true;
+  });
+}
+function dlgEdit(t){
+  const isNew=!t; t=t||{teamsAngefragt:2,kontakt:{typ:"email"},status:"entwurf"};
+  const k=t.kontakt||{};
+  openDlg(`<h3>${isNew?"Neues Turnier":"Bearbeiten: "+esc(t.name)}</h3><div class="f">
+    <label>Turniername<input type="text" name="name" value="${esc(t.name)}" required></label>
+    <div class="f2"><label>Kurzname (Kalender)<input type="text" name="kurz" value="${esc(t.kurz)}"></label>
+    <label>Veranstalter<input type="text" name="veranstalter" value="${esc(t.veranstalter)}"></label></div>
+    <div class="f2"><label>Datum<input type="date" name="datum" value="${esc(t.datum)}"></label>
+    <label>Uhrzeit<input type="text" name="zeit" value="${esc(t.zeit)}"></label></div>
+    <label class="chk"><input type="checkbox" name="datumUnsicher"${t.datumUnsicher?" checked":""}> Datum/Jahr noch unbestätigt</label>
+    <label>Ort<input type="text" name="ort" value="${esc(t.ort)}"></label>
+    <div class="f2"><label>Teams angefragt<input type="number" name="teamsAngefragt" min="1" max="5" value="${esc(t.teamsAngefragt)}"></label>
+    <label>Spielstärke (optional)<input type="text" name="staerke" value="${esc(t.staerke)}"></label></div>
+    <div class="f2"><label>Modus<input type="text" name="modus" value="${esc(t.modus)}"></label>
+    <label>Startgeld<input type="text" name="startgeld" value="${esc(t.startgeld)}"></label></div>
+    <div class="f2"><label>Kontakt-Kanal<select name="ktyp"><option value="email"${k.typ==="email"?" selected":""}>E-Mail</option><option value="whatsapp"${k.typ==="whatsapp"?" selected":""}>WhatsApp</option><option value="online"${k.typ==="online"?" selected":""}>Online-Formular</option><option value="unbekannt"${k.typ==="unbekannt"?" selected":""}>Unbekannt</option></select></label>
+    <label>E-Mail / Nummer<input type="text" name="kwert" value="${esc(k.wert)}"></label></div>
+    <label>Kontaktperson<input type="text" name="kperson" value="${esc(k.person)}"></label>
+    <label>Betreff (bei E-Mail)<input type="text" name="betreff" value="${esc(t.betreff)}"></label>
+    <label>Nachrichtentext<textarea name="nachricht" style="min-height:140px">${esc(t.nachricht)}</textarea></label>
+    <label>Nächster Schritt<input type="text" name="naechsterSchritt" value="${esc(t.naechsterSchritt)}"></label></div>`,
+  async fd=>{
+    const g=n=>String(fd.get(n)||"").trim();
+    const data={name:g("name"),kurz:g("kurz")||g("name").split(/\s|–/)[0],veranstalter:g("veranstalter"),datum:g("datum")||null,zeit:g("zeit"),
+      datumUnsicher:!!fd.get("datumUnsicher"),ort:g("ort"),teamsAngefragt:+g("teamsAngefragt")||2,staerke:g("staerke"),modus:g("modus"),startgeld:g("startgeld"),
+      kontakt:{typ:g("ktyp"),wert:g("kwert"),person:g("kperson")},betreff:g("betreff"),nachricht:g("nachricht"),naechsterSchritt:g("naechsterSchritt")};
+    if(isNew){
+      if(!col){toast("Keine Verbindung zur Datenbank");return false}
+      const id=(data.kurz||"turnier").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")+"-"+Date.now().toString(36);
+      try{await col.doc(id).set({...data,id,jahrgang:2019,status:"entwurf",teamsBestaetigt:0,verlauf:[{d:todayISO(),k:"erfasst",t:"Turnier erfasst"}]});toast("Turnier angelegt");return true}
+      catch(e){toast("Anlegen fehlgeschlagen");console.error(e);return false}
+    }
+    return save(t.id,data,"Änderungen gespeichert");
+  });
+}
+
+/* ---------- Events ---------- */
+document.addEventListener("click",e=>{
+  const ov=e.target.closest("[data-ov]");
+  const ne=e.target.closest("[data-nein]");
+  if(ne){setNein(ne.dataset.nein,ne.dataset.ja==="1");return}
+  const de=e.target.closest("[data-det]");
+  if(de){const id=de.dataset.det;ovOffen=ovOffen===id?null:id;renderOverview();const n=document.querySelector(`#ovw [data-det="${id}"]`);if(n)n.focus({preventScroll:true});return}
+  if(ov){ovOffen=null;ovFilter=ov.dataset.ov;renderOverview();const n=document.querySelector(`[data-ov="${ovFilter}"]`);if(n)n.focus({preventScroll:true});return}
+  const go=e.target.closest("[data-go]");
+  if(go){const id=go.dataset.go;$("#mehr").open=true;if(filter!=="alle"&&!filtered().some(t=>t.id===id)){filter="alle";renderTabs();renderCards()}
+    const el=document.getElementById("t-"+id);if(el){el.scrollIntoView({behavior:"smooth",block:"start"});el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),1600)}return}
+  const tab=e.target.closest("[data-tab]");if(tab){filter=tab.dataset.tab;renderTabs();renderCards();return}
+  const cp=e.target.closest("[data-copy]");
+  if(cp){const t=byId(cp.dataset.id);if(!t)return;const k=t.kontakt||{};
+    ({abmeldung:()=>copy(t.abmeldung,"Abmeldung"),text:()=>copy(t.nachricht,"Nachricht"),betreff:()=>copy(t.betreff,"Betreff"),mail:()=>copy(k.wert,"Adresse"),nummer:()=>copy(k.wert,"Nummer")})[cp.dataset.copy]();return}
+  const act=e.target.closest("[data-act]");
+  if(act){const t=byId(act.dataset.id);if(!t)return;({sent:dlgSent,answer:dlgAnswer,note:dlgNote,edit:dlgEdit,cancel:dlgCancel,follow:dlgFollow,abgemeldet:t=>save(t.id,{akut:"",naechsterSchritt:"Keine Aktion.",verlauf:addHist(t,{d:todayISO(),k:"notiz",t:"Abmeldung an Veranstalter verschickt"})},"Abmeldung vermerkt")})[act.dataset.act](t)}
+});
+$("#prev").onclick=()=>{view.m--;if(view.m<0){view.m=11;view.y--}renderCal()};
+$("#next").onclick=()=>{view.m++;if(view.m>11){view.m=0;view.y++}renderCal()};
+$("#addBtn").onclick=()=>dlgEdit(null);
+
+/* ---------- Daten: SEED aus der Seite + gemeinsame Änderungen (turnier-sync) ---------- */
+const SEED=JSON.parse(document.getElementById("seed").textContent);
+const SYNC=(["127.0.0.1","localhost"].includes(location.hostname)?"http://127.0.0.1:8787":"https://germania-turnier-sync.rossbach-tools.workers.dev")+"/stand";
+const lese=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const merke=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}};
+let gemeinsam=lese("germania-sync-v1",{version:0,items:{},nein:{}});
+let offen=lese("germania-offen-v1",[]);
+let schluessel=lese("germania-schluessel",""), syncLage="", laeuft=false;
+// Gerät verbinden: Seite einmal mit #geraet=<Schlüssel> öffnen
+const mh=location.hash.match(/^#geraet=([\w-]{16,})$/);
+if(mh){schluessel=mh[1];merke("germania-schluessel",schluessel);history.replaceState(null,"",location.pathname+location.search)}
+// Alte Klicks dieses Geräts einmalig übernehmen
+(function(){
+  const altNein=lese("germania-will-nicht-v1",[]), alt=lese("germania-turniere-v1",null);
+  altNein.forEach(id=>offen.push({id,nein:true}));
+  if(alt&&alt.stand===SEED.stand)(alt.items||[]).forEach(t=>{
+    const o=SEED.items.find(x=>x.id===t.id)||{},p={};
+    Object.keys(t).forEach(k=>{if(JSON.stringify(t[k])!==JSON.stringify(o[k]))p[k]=t[k]});
+    if(Object.keys(p).length)offen.push({id:t.id,patch:p});
+  });
+  if(altNein.length||alt){if(merke("germania-offen-v1",offen)){localStorage.removeItem("germania-will-nicht-v1");localStorage.removeItem("germania-turniere-v1")}}
+})();
+function baue(){
+  const patch={},n={...gemeinsam.nein};
+  Object.entries(gemeinsam.items).forEach(([id,p])=>patch[id]={...p});
+  offen.forEach(c=>{if(c.patch)patch[c.id]={...patch[c.id],...c.patch};if("nein" in c)n[c.id]=c.nein});
+  const da=new Set(SEED.items.map(t=>t.id));
+  items=SEED.items.map(t=>patch[t.id]?{...t,...patch[t.id]}:t);
+  Object.entries(patch).forEach(([id,p])=>{if(!da.has(id)&&p.name)items.push({...p,id})});
+  nein=new Set(Object.keys(n).filter(id=>n[id]));
+}
+function zeigeLage(){
+  const e=$("#sync");if(!e)return;
+  const [k,t]=!schluessel?["aus","Dieses Gerät ist nicht verbunden: Klicks bleiben nur hier"]
+    :syncLage==="falsch"?["warn","Schlüssel passt nicht: Gerät bitte neu verbinden"]
+    :syncLage==="weg"||offen.length?["warn",offen.length?"Noch nicht abgeglichen, wird automatisch nachgeholt":"Gerade keine Verbindung"]
+    :syncLage==="ok"?["gut","Auf allen Geräten gleich"]:["aus","Wird abgeglichen …"];
+  e.className="sync "+k;e.textContent=t;
+}
+async function abgleich(){
+  if(laeuft)return;laeuft=true;
+  const n=offen.length;
+  try{
+    const r=n&&schluessel
+      ?await fetch(SYNC,{method:"POST",headers:{"Content-Type":"application/json","X-Schluessel":schluessel},body:JSON.stringify({changes:offen.slice(0,n)})})
+      :await fetch(SYNC,{cache:"no-store"});
+    if(r.status===401)syncLage="falsch";
+    else if(!r.ok)syncLage="weg";
+    else{
+      const d=await r.json();
+      const neu=d.version!==gemeinsam.version||(n&&schluessel);
+      gemeinsam=d;merke("germania-sync-v1",d);
+      if(n&&schluessel){offen=offen.slice(n);merke("germania-offen-v1",offen)}
+      syncLage="ok";
+      if(neu){baue();renderAll()}
+    }
+  }catch(e){syncLage="weg"}
+  laeuft=false;zeigeLage();
+  if(offen.length&&schluessel&&syncLage==="ok")abgleich();
+}
+function aendere(c){offen.push(c);const ok=merke("germania-offen-v1",offen);baue();renderAll();zeigeLage();abgleich();return ok}
+col={doc:id=>({
+  update:async p=>{aendere({id,patch:p})},
+  set:async d=>{aendere({id,patch:{...d,id}})}
+})};
+baue();loaded=true;
+zeigeLage();abgleich();
+setInterval(()=>{if(!document.hidden)abgleich()},20000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)abgleich()});
+window.addEventListener("online",abgleich);
+renderAll();
+})();
+</script>
+</body>
+</html>

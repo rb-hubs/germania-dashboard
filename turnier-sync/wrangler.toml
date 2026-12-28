@@ -1,0 +1,13 @@
+name = "germania-turnier-sync"
+main = "worker.js"
+compatibility_date = "2024-09-23"
+
+# Schreibschlüssel, nie hier eintragen:  npx wrangler secret put SCHLUESSEL
+
+[[durable_objects.bindings]]
+name = "PLAN"
+class_name = "Plan"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Plan"]

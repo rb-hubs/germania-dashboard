@@ -1,0 +1,30 @@
+# Kommt ein Trainingsplan offen an, wird er hier sofort verschlüsselt.
+name: Seiten verschlüsseln
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'trainingsplan*.html']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: schutz
+jobs:
+  schutz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Verschlüsseln
+        env:
+          GERMANIA_PASSWORT: ${{ secrets.GERMANIA_PASSWORT }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node schutz/schutz.mjs alles
+          node schutz/schutz.mjs pruefen
+          if git diff --quiet; then exit 0; fi
+          git config user.name "Germania Schutz"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Seiten verschlüsselt"
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
