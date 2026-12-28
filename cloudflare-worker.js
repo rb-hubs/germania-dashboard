@@ -7,7 +7,6 @@
  * Environment Variables (Secrets):
  *   NOTION_TOKEN  – Notion Internal Integration Token
  *   SYNC_SECRET   – Shared Secret für Auth (verhindert Missbrauch)
- *   SCHLUESSEL    – Geräteschlüssel zum Lesen (Kopfzeile X-Schluessel), derselbe wie bei germania-turnier-sync
  *
  * Deploy: wrangler deploy
  */
@@ -27,11 +26,8 @@ export default {
 
     const url = new URL(request.url);
 
-    // GET-Routes (read-only, nur mit Geräteschlüssel – hier stehen Namen von Kindern)
+    // GET-Routes (read-only, public)
     if (request.method === 'GET') {
-      if (url.pathname !== '/health' && !(await schluesselPasst(request, env))) {
-        return jsonResponse({ error: 'Unauthorized' }, 401, request);
-      }
       if (url.pathname === '/trainings') return handleGetTrainings(request, env);
       if (url.pathname === '/turniere') return handleGetTurniere(request, env);
       if (url.pathname === '/kader') return handleGetKader(request, env);
@@ -543,16 +539,6 @@ async function handleGetDashboardData(request, env) {
 
 // --- Helpers ---
 
-// Ohne hinterlegten Schlüssel bleibt alles zu. Vergleich über Hashes, damit die Laufzeit nichts verrät.
-async function schluesselPasst(request, env) {
-  if (!env.SCHLUESSEL) return false;
-  const hash = async (t) => new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)));
-  const [a, b] = await Promise.all([hash(request.headers.get('X-Schluessel') || ''), hash(env.SCHLUESSEL)]);
-  let d = 0;
-  for (let i = 0; i < a.length; i++) d |= a[i] ^ b[i];
-  return d === 0;
-}
-
 function handleCORS(request) {
   const origin = request.headers.get('Origin') || '';
   const allowedOrigin = ALLOWED_ORIGINS.find(o => origin.startsWith(o)) || ALLOWED_ORIGINS[0];
@@ -562,7 +548,7 @@ function handleCORS(request) {
     headers: {
       'Access-Control-Allow-Origin': allowedOrigin,
       'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
-      'Access-Control-Allow-Headers': 'Content-Type, X-Schluessel',
+      'Access-Control-Allow-Headers': 'Content-Type',
       'Access-Control-Max-Age': '86400'
     }
   });
